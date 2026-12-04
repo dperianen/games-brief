@@ -53,7 +53,7 @@ def write_feed(site, base, eps):
         items.append(f"""    <item>
       <title>{escape(e['title'])}</title>
       <description>{escape(e['summary'])}</description>
-      <guid isPermaLink="false">{escape(e['file'])}</guid>
+      <guid isPermaLink="false">{escape(e['file'])}-{e['bytes']}</guid>
       <pubDate>{e['pubDate']}</pubDate>
       <enclosure url="{escape(url)}" length="{e['bytes']}" type="audio/mpeg"/>
       <itunes:duration>{e['duration']}</itunes:duration>

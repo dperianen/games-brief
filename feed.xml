@@ -5,7 +5,7 @@
     <link>https://dperianen.github.io/games-brief</link>
     <description>A private daily briefing on AI in games, 3D generative AI, studio news, layoffs, announcements, trailers and cancellations.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:15:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:32:21 +0000</lastBuildDate>
     <itunes:author>Darren Perianen</itunes:author>
     <itunes:image href="https://dperianen.github.io/games-brief/cover.png"/>
     <itunes:category text="News"/>
@@ -13,11 +13,11 @@
     <itunes:block>Yes</itunes:block>
     <item>
       <title>Games Brief — Friday, December 4, 2026</title>
-      <description>Welcome episode: testing the feed.</description>
-      <guid isPermaLink="false">games-brief-2026-12-04.mp3</guid>
+      <description>Halo moves to Activision's new Methodical Games; reported Skydance–Warner Bros. cuts of up to 8,000; Google Pillowfort and Unity Spark launch prompt-to-playable game makers.</description>
+      <guid isPermaLink="false">games-brief-2026-12-04.mp3-2702253</guid>
       <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
-      <enclosure url="https://dperianen.github.io/games-brief/episodes/games-brief-2026-12-04.mp3" length="255021" type="audio/mpeg"/>
-      <itunes:duration>00:31</itunes:duration>
+      <enclosure url="https://dperianen.github.io/games-brief/episodes/games-brief-2026-12-04.mp3" length="2702253" type="audio/mpeg"/>
+      <itunes:duration>05:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
