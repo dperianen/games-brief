@@ -1,0 +1,31 @@
+Good morning Darren, here's your Games Brief for Friday, December fourth.
+
+Three big stories today. First, Halo has a new home. Activision has bought Methodical Games, a young studio in Raleigh, North Carolina, to lead development of the next Halo. Halo Studios carries on only as a small team supporting the existing games, and GeekWire thinks the new game is unlikely to arrive before 2030.
+
+Second, the Skydance and Warner Brothers merger could bring very deep cuts. The L A Times reports the combined company is planning somewhere between forty-five hundred and eight thousand job cuts across the U S and Canada early next year, as part of six billion dollars in savings. Skydance disputes that number, and so far the reporting is about film and TV, with nothing specific yet on the games side.
+
+Third, two prompt-to-playable game makers landed in the same week. Google Labs unveiled Pillowfort, a Gemini-based tool that builds 2D and 3D games and exports them as a zip file. That came a day after Unity opened a closed beta of Unity Spark, an agent-driven browser tool that runs on the Unity runtime and pulls from the Asset Store.
+
+On A I in games more broadly. With Pillowfort, you sketch or describe a game, then pause it and circle parts of the screen to ask for changes. Google says your uploads aren't used for training. Unity Spark needs no install, has a web editor for refining what the agent produces, and supports co-creation. The question to watch is whether Unity brings it into professional workflows.
+
+Activision's Q A union, about two hundred and sixty members with the Communications Workers of America, ratified a three-year contract. It includes raises, limits on crunch, recall rights, and limits on Activision bringing in A I unilaterally. Expect that A I language to show up as a template in other contracts.
+
+And Playtika is cutting about fifteen percent of its staff, saying nearly everyone there now uses A I every day and that it's moving to smaller, autonomous teams. It's one of the most explicit A I-linked layoffs from a major games company so far.
+
+Now, 3D generative A I. Scenario has launched Astra Rigging, which turns static props and mechanical meshes into articulated assets with animation clips, automatically finding hinges and latches. In one demo, a toy excavator came out with thirty clips. Non-humanoid rigging is still mostly done by hand, so this one is worth a look.
+
+On the research side, a November arXiv paper called PostMesh post-trains a flow-based artist-mesh generator with a reward for clean artist topology. It reports quality similar to autoregressive mesh generators at about two and a half seconds per mesh, compared with anywhere from half a minute to several minutes. If that holds up, batch generation with artist-quality topology gets practical.
+
+For a production reality check, eighty level dot com has a breakdown of Rayman Legends Retold, where Ubisoft rebuilt the cast in 3D using Maya rigs and more than seven thousand hand-made animation clips. It's a useful benchmark for scoping where generative animation could save time.
+
+In industry and business news, Xbox announced twelve changes for developers. They include dropping up-front concept approval, a reworked certification review, precompiled PC shaders, and the ability to use retail consoles as dev kits. State of Decay 3 has moved to an outside publisher, Secret Mode. Twitch has a new C E O, Stephen Gillett, replacing Dan Clancy. And an analysis of Steam found that eighty-three percent of November's more than eleven thousand releases never reached ten concurrent players, partly because of a wave of A I-coded titles.
+
+On layoffs. Besides Playtika's roughly four hundred roles, PlayerUnknown Productions, Brendan Greene's Amsterdam studio, has gone bankrupt. All twenty-five staff are gone, Prologue is frozen, and the planned game Artemis, about thirty percent complete, is dead.
+
+On announcements. Motive officially revealed Marvel's Iron Man, a single-player action game for PlayStation 5, Xbox Series and PC in 2027. Nightdive is remastering Alien Trilogy for current and last-gen platforms, including Switch 2. Dispatch Season 2 is confirmed, with Aaron Paul returning; Season 1 has sold more than five million copies. And Bungie's big Marathon update adds a roguelike P V E mode.
+
+On cancellations and delays, apart from Artemis it was a quiet day. Zaleste has slipped to 2027 in Japan.
+
+And from inside baseball. Build a Rocket Boy, the studio behind MindsEye, is reportedly suing a U K YouTuber for up to about two hundred million dollars over alleged sabotage. Former id Software developers called Xbox's layoffs shocking for such a lean studio. And Sony has pushed its fourth P S 5 firmware update in six weeks to keep blocking jailbreaks.
+
+That's your brief. Links to everything are in your email. Have a great Friday.

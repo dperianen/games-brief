@@ -39,6 +39,50 @@ def synth(text, models, voice, out_mp3):
     return len(wav) / sr
 
 
+def synth_google(text, voice, out_mp3):
+    """Google Cloud Text-to-Speech (Chirp 3 HD) via REST with an API key in GOOGLE_TTS_API_KEY."""
+    import base64, urllib.request
+    key = os.environ.get("GOOGLE_TTS_API_KEY")
+    if not key:
+        raise RuntimeError("GOOGLE_TTS_API_KEY not set")
+    paras = [p.strip().replace("\n", " ") for p in re.split(r"\n\s*\n", text) if p.strip()]
+    # Group paragraphs into chunks well under the per-request limit.
+    chunks, cur = [], ""
+    for p in paras:
+        if cur and len(cur) + len(p) > 1500:
+            chunks.append(cur); cur = p
+        else:
+            cur = (cur + "\n\n" + p) if cur else p
+    if cur:
+        chunks.append(cur)
+    lang = "-".join(voice.split("-")[:2])
+    tmpdir = tempfile.mkdtemp()
+    parts = []
+    for i, c in enumerate(chunks):
+        body = json.dumps({"input": {"text": c}, "voice": {"languageCode": lang, "name": voice},
+                           "audioConfig": {"audioEncoding": "MP3", "sampleRateHertz": 24000}}).encode()
+        req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize",
+                                     data=body, headers={"Content-Type": "application/json", "X-Goog-Api-Key": key})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            audio = base64.b64decode(json.load(r)["audioContent"])
+        part = os.path.join(tmpdir, f"p{i:03d}.mp3")
+        open(part, "wb").write(audio)
+        parts.append(part)
+    lst = os.path.join(tmpdir, "list.txt")
+    # 0.5s of silence between chunks
+    sil = os.path.join(tmpdir, "sil.mp3")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
+                    "-t", "0.5", "-b:a", "64k", sil], check=True)
+    with open(lst, "w") as f:
+        for part in parts:
+            f.write(f"file '{part}'\nfile '{sil}'\n")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
+                    "-ac", "1", "-b:a", "64k", out_mp3], check=True)
+    dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out_mp3],
+                         capture_output=True, text=True, check=True).stdout.strip()
+    return float(dur)
+
+
 def make_cover(path):
     # 1400x1400 plain cover generated with ffmpeg (no external assets).
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=0x1b2340:s=1400x1400",
@@ -88,7 +132,10 @@ def main():
     ap.add_argument("--base-url", required=True)
     ap.add_argument("--date", default=dt.date.today().isoformat())
     ap.add_argument("--models", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "models"))
-    ap.add_argument("--voice", default="am_michael")
+    ap.add_argument("--engine", choices=["google", "kokoro", "auto"], default="kokoro",
+                    help="auto = try Google Chirp 3 HD, fall back to Kokoro")
+    ap.add_argument("--voice", default="am_michael", help="Kokoro voice")
+    ap.add_argument("--google-voice", default="en-US-Chirp3-HD-Charon")
     ap.add_argument("--summary", default="")
     ap.add_argument("--keep", type=int, default=30)
     a = ap.parse_args()
@@ -101,7 +148,18 @@ def main():
     text = open(a.script).read()
     fname = f"games-brief-{a.date}.mp3"
     out = os.path.join(site, "episodes", fname)
-    secs = synth(text, a.models, a.voice, out)
+    engine = a.engine
+    if engine in ("google", "auto"):
+        try:
+            secs = synth_google(text, a.google_voice, out)
+            engine = "google"
+        except Exception as e:
+            if a.engine == "google":
+                raise
+            print(f"Google TTS failed ({e}); falling back to Kokoro", file=sys.stderr)
+            engine = "kokoro"
+    if engine == "kokoro":
+        secs = synth(text, a.models, a.voice, out)
 
     idx_path = os.path.join(site, "episodes.json")
     eps = json.load(open(idx_path)) if os.path.exists(idx_path) else []
@@ -124,7 +182,7 @@ def main():
     eps = eps[:a.keep]
     json.dump(eps, open(idx_path, "w"), indent=2)
     write_feed(site, base, eps)
-    print(json.dumps({"mp3": out, "seconds": round(secs), "feed": os.path.join(site, "feed.xml")}))
+    print(json.dumps({"engine": engine, "mp3": out, "seconds": round(secs), "feed": os.path.join(site, "feed.xml")}))
 
 
 if __name__ == "__main__":

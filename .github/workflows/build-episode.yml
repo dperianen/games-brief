@@ -1,0 +1,81 @@
+name: Build episode
+
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/*.txt"]
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Episode date (YYYY-MM-DD). Blank = newest script."
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: build-episode
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pick script
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.date }}" ]; then D="${{ github.event.inputs.date }}"; else
+            D=$(ls scripts/*.txt | grep -v '\.summary\.txt$' | sort | tail -1 | xargs -n1 basename | sed 's/\.txt$//'); fi
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          S=""; [ -f "scripts/$D.summary.txt" ] && S=$(head -c 400 "scripts/$D.summary.txt")
+          { echo "summary<<EOS"; echo "$S"; echo "EOS"; } >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install tools
+        run: |
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          pip install -q kokoro-onnx soundfile
+
+      - name: Cache Kokoro fallback voice
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+
+      - name: Download Kokoro fallback voice
+        run: |
+          mkdir -p models
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+            [ -s models/$f ] || curl -sL -o models/$f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f
+          done
+
+      - name: Build episode (Google Chirp 3 HD, Kokoro fallback)
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          GOOGLE_TTS_VOICE: ${{ vars.GOOGLE_TTS_VOICE }}
+          SUMMARY: ${{ steps.pick.outputs.summary }}
+        run: |
+          python3 tools/build_episode.py --engine auto \
+            --google-voice "${GOOGLE_TTS_VOICE:-en-US-Chirp3-HD-Charon}" \
+            --script "scripts/${{ steps.pick.outputs.date }}.txt" --site-dir . \
+            --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" \
+            --date "${{ steps.pick.outputs.date }}" --models models \
+            --summary "$SUMMARY" | tee build.json
+
+      - name: Commit and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add episodes feed.xml episodes.json cover.png
+          git commit -m "Episode ${{ steps.pick.outputs.date }} ($(python3 -c 'import json;print(json.load(open("build.json"))["engine"])'))" || exit 0
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
