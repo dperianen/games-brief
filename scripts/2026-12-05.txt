@@ -1,0 +1,25 @@
+Good morning Darren, here's your Games Brief for Saturday, December 5.
+
+It's a quiet weekend morning after a very busy Friday, so today is a shorter edition. It covers what broke late yesterday, plus a few pipeline-relevant items from earlier in the week that hadn't made the brief yet.
+
+Here are your top three.
+
+First, the U K government is leaning on the games industry over loot boxes. The Department for Culture, Media and Sport published research on Friday finding that forty-five percent of children have spent money on loot boxes. A third of parents don't have even a basic understanding of what they are. Industry leaders have agreed a four-point plan: better age assurance, better risk awareness, clearer information, and monitoring and reporting duties. The trade body Ukie will draw up an action plan with the government. There's no deadline and no threat of legislation yet, but the minister said no industry should profit at the expense of children's safety. If you have live-service titles shipping in the U K, expect age-gating and disclosure requirements to tighten.
+
+Second, NVIDIA's Kimodo motion model is now inside Unreal Engine five point nine Preview. It's the first A I motion-generation model wired into Unreal's guided animation framework. Animators can generate character motion directly in Sequencer from text prompts, spline paths and target poses at chosen frames. It's preview-only for now. Still, it's the clearest sign yet that text-to-motion is moving from standalone web tools into the engine timeline, which is where animators actually block things out.
+
+Third, the indie scene is filling the hole left by Valve's cancelled February Steam Next Fest, and several of the replacements ban generative A I. Kotaku rounds them up. itch dot io is running a late-February festival for new games and demos. Six One Indie's Demo Days runs at the end of February and bars games with player-facing generative A I. Demo Derby, on February twenty-second, caps entries at two hundred demos and bans generative A I outright. That's a notable split: the discovery channels forming in Valve's absence are curating against exactly the flood that forced the cancellation.
+
+Now, A I in games. Korea's N C A I has connected its VARCO Sound audio-generation platform to the A I game-making platform Verse8 through the Model Context Protocol. That means agents can generate sound effects and ambient audio from plain-language requests. The two are running a free Christmas Game Jam from December eighth to the twenty-ninth, with five thousand dollars in prizes. Elsewhere, NVIDIA's recent developer update also brought version one point eight of its In-Game Inferencing S D K, with updated llama dot c p p and whisper backends. Nsight Graphics now ships with an M C P server, so agentic tools can poke at frame captures.
+
+In 3D generation, alongside Kimodo, a new arXiv paper called DuetCrafter proposes an agentic, hybrid approach to mesh generation. A model works with conventional geometric modelling tools rather than generating raw triangles. I couldn't get through to the full paper this morning, so treat that one as a pointer for now. Otherwise it's quiet after this week's run of Meshy and Hunyuan updates.
+
+On layoffs, nothing new broke overnight. One item from earlier in the week that we hadn't covered: Fenris Creations, the EVE Online studio, has made cuts in Reykjavik and proposed more at its London office. It hasn't given a headcount. The cuts mainly hit EVE Frontier and EVE Vanguard, while EVE Online itself is minimally affected. The studio says all three games continue, with Frontier heading to open beta and Vanguard toward Steam early access.
+
+Announcements and trailers. A few PC Gaming Show items we hadn't covered yet. R G G Studio's Stranger Than Heaven got a combat trailer ahead of its January fifteenth launch, day one on Game Pass. The Expanse: Osiris Reborn showed a new combat trailer and is due in 2027. Nightdive's Thief: The Dark Project Remastered is out now, with a brand-new campaign set between the first two games. Dates set: Elta: Defy All Gods on February second, Grave Seasons on March ninth, and Erosion on April second. And a small correction to watch: Pure Xbox lists The Talos Principle Three for March twenty-seventh, not the March eleventh date we reported on Friday, so check before you put it in a calendar.
+
+Cancellations and delays: a quiet day.
+
+And inside baseball: also quiet. All eyes are now on The Game Awards next Thursday. Keighley's mystery technology premiere is still unexplained, and the Witcher four gameplay rumors are still unconfirmed.
+
+That's your brief. Links to everything are in your email. Have a good weekend, Darren.
