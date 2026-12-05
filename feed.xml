@@ -5,7 +5,7 @@
     <link>https://dperianen.github.io/games-brief</link>
     <description>A private daily briefing on AI in games, 3D generative AI, studio news, layoffs, announcements, trailers and cancellations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:16:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:35:58 +0000</lastBuildDate>
     <itunes:author>Darren Perianen</itunes:author>
     <itunes:image href="https://dperianen.github.io/games-brief/cover.png"/>
     <itunes:category text="News"/>
@@ -13,11 +13,11 @@
     <itunes:block>Yes</itunes:block>
     <item>
       <title>Games Brief — Friday, December 4, 2026</title>
-      <description>Halo moves to Activision's new Methodical Games; reported Skydance–Warner Bros. cuts of up to 8,000; Google Pillowfort and Unity Spark launch prompt-to-playable game makers.</description>
-      <guid isPermaLink="false">games-brief-2026-12-04.mp3-2357804</guid>
+      <description>Activision's Methodical Games takes over Halo while Halo Studios stays on; Godot gets free console porting from W4 Games; Meshy 7.5 low-poly output and Tencent Hy3D 3.6 push 3D generation closer to production.</description>
+      <guid isPermaLink="false">games-brief-2026-12-04.mp3-2513516</guid>
       <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
-      <enclosure url="https://dperianen.github.io/games-brief/episodes/games-brief-2026-12-04.mp3" length="2357804" type="audio/mpeg"/>
-      <itunes:duration>04:54</itunes:duration>
+      <enclosure url="https://dperianen.github.io/games-brief/episodes/games-brief-2026-12-04.mp3" length="2513516" type="audio/mpeg"/>
+      <itunes:duration>05:14</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
