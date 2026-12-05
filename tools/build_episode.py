@@ -164,11 +164,19 @@ def main():
     idx_path = os.path.join(site, "episodes.json")
     eps = json.load(open(idx_path)) if os.path.exists(idx_path) else []
     eps = [e for e in eps if e["file"] != fname]
-    d = dt.date.fromisoformat(a.date)
-    pub = dt.datetime(d.year, d.month, d.day, 11, 0, tzinfo=dt.timezone.utc)  # ~6am ET
+    # A date may carry an edition suffix (e.g. 2026-12-04b) for extra episodes
+    # on the same day; those get their own file, a labelled title and a "now" pubDate.
+    d = dt.date.fromisoformat(a.date[:10])
+    edition = a.date[10:].strip("-")
+    if edition:
+        pub = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+        label = " (late edition)"
+    else:
+        pub = dt.datetime(d.year, d.month, d.day, 11, 0, tzinfo=dt.timezone.utc)  # ~6am ET
+        label = ""
     eps.insert(0, {
         "file": fname,
-        "title": f"Games Brief — {d.strftime('%A, %B')} {d.day}, {d.year}",
+        "title": f"Games Brief — {d.strftime('%A, %B')} {d.day}, {d.year}{label}",
         "summary": a.summary or text[:300].replace("\n", " "),
         "pubDate": email.utils.format_datetime(pub),
         "bytes": os.path.getsize(out),

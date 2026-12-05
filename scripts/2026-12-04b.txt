@@ -1,0 +1,19 @@
+Good evening Darren, here's the late edition of your Games Brief for Friday, December 4.
+
+This one is short. It covers only what came in after the morning and evening briefs, plus a few stories from earlier this week that are worth catching up on.
+
+First, three D generation, where Meshy had a busy week. Meshy 7.5 is now available through the A P I for text, image and multi-image to three D. The feature that matters most for production is a new low-poly option. It returns a game-resolution mesh at about two percent of the original polycount, along with a baked normal map that keeps the surface detail. Meshy claims the best U V unwrapping metrics of any generator it tested, and a full run, including the low-poly mesh, U Vs and normal map, in under two minutes. Those are Meshy's own benchmarks against unnamed competitors, so they're worth checking against your own asset set. Meshy also added a Model Edit A P I that reshapes untextured models from a text prompt. Version two of the A P I is now generally available, and version one stops getting new features on January fifteenth. Earlier in the week it added a rigging check endpoint that tells you before you spend credits whether a mesh can be rigged, plus quadruped rigging and animation.
+
+Tencent released Hy three D three point six. It produces watertight meshes up to two million faces, eight K P B R textures, quad retopology, splitting into more than fifty parts, and rigging, with F B X, G L B and U S D Z export. The catch is that it's cloud-only, at roughly fifty cents to a dollar fifty a generation, with no open weights. Teams that need to run generation on their own hardware are still on the older open Hunyuan three D two point one.
+
+Next, labor. Jason Schreier at Bloomberg dug into why Rockstar's U K staff voted down their union, with only about a quarter in favor. Employees feared losing individually negotiated bonuses after Grand Theft Auto Six, some senior staff campaigned openly against it, and an old organizer document about destabilizing the studio badly damaged trust. The union says it will keep organizing.
+
+On platforms, a catch-up item. Valve has cancelled February's Steam Next Fest while it deals with a flood of submissions, many of them made quickly with generative A I. Valve is hiring more reviewers and building new tools, and it says it won't make exceptions for affected developers.
+
+In business, The Verge reports that Xbox is close to selling Arkane Lyon. The buyer is unnamed and isn't Ubisoft, and it could be the studio's own management. The deal reportedly guarantees Marvel's Blade launches on Game Pass. ARC Raiders also shadow-dropped onto Game Pass, and Blizzard has set up a dedicated team for its older games.
+
+One more closure. Tencent-owned Yager, the Berlin studio that maintains Dune Awakening, has filed for insolvency. No headcount has been given.
+
+Finally, a few quick hits. The Grand Theft Auto Six soundtrack will get a live performance at The Game Awards next Thursday. Marvel's Wolverine has added a permadeath mode. And Sean Murray says Light No Fire is Hello Games' most ambitious project yet, still with no release date.
+
+That's your brief. Links to everything are in your email. Have a good night, Darren.
