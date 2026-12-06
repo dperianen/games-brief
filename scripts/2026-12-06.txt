@@ -1,0 +1,33 @@
+Good morning Darren, here's your Games Brief for Sunday, December 6.
+
+It's a quiet weekend, so this is a short edition. It covers what broke late Friday and through Saturday, plus a couple of tooling stories from Friday that hadn't made the brief yet.
+
+Here are your top three.
+
+First, Paradox has had an A I problem with Crusader Kings Three. Players noticed oddly repetitive phrasing in the Silk and Silver expansion, with lines like "coin is coin" turning up again and again. Game director Alexander Oltner has now admitted he used A I for ideation and suggested phrasing on the events he wrote himself. Because he's the director, his sign-off was final, so that writing skipped the second review everyone else's work gets. He concedes a portion of the events are significantly below the studio's quality standards. Paradox will rewrite them and ship an update before Christmas, with full review this time. The lesson for anyone setting A I policy is that the failure was in the review process, not the tool. Seniority became a bypass.
+
+Second, Godot console porting is going free. W4 Games, the commercial company founded by core Godot contributors, has donated its console porting technology to the Godot Foundation. That includes the source code, the tooling and the infrastructure. PlayStation Five and Xbox Series are the initial targets, and Switch support is in progress. The export templates will be M I T licensed, and access is limited to developers already licensed by the platform holders. Previously this cost at least eight hundred dollars a year. The catch is timing: the Foundation calls this a transition phase, with rollout sometime in 2027. Even so, it removes one of the last practical arguments against Godot for small console-bound teams.
+
+Third, Fortnite has dropped numbered chapters. Fortnite Infinite Season One went live on Saturday after the Out of Time event. It has a new cloud-island map, a limited-time first-person battle royale mode, and a feature called Runs. After a Victory Royale, Runs drops you straight into another live match with your winning loadout instead of sending you back to the lobby. There's also a new Infinite Level progression track. It's a meaningful change to the core loop, and worth watching for retention numbers.
+
+Now, A I in games. Beyond Crusader Kings, Oltner also said A I is used across Paradox for engine code, automated tests and bug tracking. That's a fairly candid picture of where a mid-sized studio is actually using these tools. Asked whether the game's Steam A I disclosure would be updated, a moderator only said the team follows storefront rules. Otherwise it's a quiet weekend for A I news.
+
+In 3D generation, two items. A new arXiv paper called TopoRefine tackles the mesh defects you get from native 3D generators, like missing fine detail and surface gaps. Rather than generating from scratch, it takes an existing mesh, predicts where local vertices should be allocated, reconstructs vertex positions, and rebuilds the faces. It's a refinement pass you could bolt onto any generator's output. The authors claim state-of-the-art results, but the abstract gives no numbers, so wait for the full paper before getting excited.
+
+On the tooling side, a new Blender add-on called Solidia entered early access on Superhive. It brings exact solid modeling into Blender: sketches with dimensions, fillets, chamfers, shells, lofts, and booleans that flag failures in red instead of producing broken geometry. The part relevant to your pipeline work is its Flux engine, which converts finished solids into all-quad meshes for games. If it holds up, it's a cheap route from C A D-style hard-surface work to game-ready topology without a round trip through another package.
+
+Industry and business is mostly covered by Godot and Fortnite today.
+
+On layoffs, nothing new was confirmed over the weekend.
+
+Announcements and trailers: Fortnite Infinite aside, it's quiet. Everyone is holding reveals for The Game Awards on Thursday.
+
+On cancellations and delistings: Power Rangers: Battle for the Grid was pulled from digital storefronts on Saturday, and its online services shut down later this month.
+
+And inside baseball. Bloomberg reports that EA's Iron Man trailer was meant to premiere at The Game Awards. Plans changed after an unfinished version leaked in August, and the trailer went out on Thursday with much less fanfare instead. Bloomberg's sources disagree on whether Geoff Keighley or EA made that call. The show is still expected to feature at least one other EA game.
+
+On labor, Wizards of the Coast's Dungeons and Dragons team and Studio X, which makes Magic: The Gathering and Duel Masters, have voted to unionize with the Communications Workers of America. They join the Magic Arena digital team, which organized earlier this year.
+
+Finally, an unconfirmed rumor. A Chinese leaker with a decent Elden Ring track record claims FromSoftware's next game is called Ghostlights. It would be a single-player soulslike with mech armor, and the leaker says it will be revealed at The Game Awards. Treat it as a rumor until Thursday.
+
+That's your brief. Links to everything are in your email. Enjoy your Sunday, Darren.
