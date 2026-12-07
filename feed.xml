@@ -5,12 +5,21 @@
     <link>https://dperianen.github.io/games-brief</link>
     <description>A private daily briefing on AI in games, 3D generative AI, studio news, layoffs, announcements, trailers and cancellations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:12:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:26:53 +0000</lastBuildDate>
     <itunes:author>Darren Perianen</itunes:author>
     <itunes:image href="https://dperianen.github.io/games-brief/cover.png"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Games Brief — Monday, December 7, 2026</title>
+      <description>PlayerUnknown Productions files for bankruptcy, Geoff Keighley teases a mystery "Soul" technology for The Game Awards, and Google Labs launches its Pillowfort AI game-prototyping canvas.</description>
+      <guid isPermaLink="false">games-brief-2026-12-07.mp3-2140460</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://dperianen.github.io/games-brief/episodes/games-brief-2026-12-07.mp3" length="2140460" type="audio/mpeg"/>
+      <itunes:duration>04:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Games Brief — Sunday, December 6, 2026</title>
       <description>Paradox admits AI-written Crusader Kings 3 DLC events slipped past review, Godot console porting is going free via a W4 Games donation, and Fortnite drops chapters for Fortnite Infinite.</description>
