@@ -1,0 +1,29 @@
+Good morning Darren, here's your Games Brief for Monday, December seventh.
+
+It was a light weekend, with most of the industry holding its fire for The Game Awards on Thursday. Here's what moved.
+
+First, the top three. PlayerUnknown Productions, the studio Brendan Greene founded after PUBG, has filed for bankruptcy in the Netherlands and appears to have closed. The filing points to weak revenue from the free-to-play Prologue: Go Wayback and a failure to find new investors. It also says Artemis, Greene's big-world project, was only about thirty percent complete.
+
+Second, Geoff Keighley is teasing something called Soul, which he describes as a new technology that will literally change your future. It premieres live on stage at The Game Awards on December tenth. Keighley calls it a technology, not a game. PC Gamer's guess is generative A I, but for now that's speculation. The teaser logo also includes a small mark that resembles Coinbase's, which may or may not mean anything.
+
+Third, Google Labs has launched Pillowfort, an experimental browser-based canvas that turns an idea or a rough sketch into a playable two D or three D game. You can pause a running game, circle things or pin comments on it, and ask for changes in plain language.
+
+On to A I in games, starting with more on Pillowfort. Games can be shared as a link or exported as a zip, and Google says uploaded material isn't used to train its models. Ustwo Studios and a studio called plai are already building original games on it. The coverage doesn't describe any real asset generation, so think of it as a prototyping and pitching tool rather than something that touches a three D content pipeline. Separately, YouTube is reportedly planning to demonetize A I generated music, which is worth watching if any of your teams lean on generated audio for trailers or soundtracks.
+
+In three D generative A I and mesh generation, it's a quiet day, with no new verified model or tool releases since Sunday.
+
+Auto-rigging has one item worth your time, slightly older than our usual window but not covered before. It's TailorRig, from Tencent with Tsinghua, Peking University and Xi'an Jiaotong, headed to SIGGRAPH Asia. It tackles garment-aware rigging for humanoids. You give it a body skeleton template plus labels like skirt, cape, sleeves or hair, and it generates the extra bone chains for those parts. Skinning happens in two stages: vertices are assigned to chains first, then the weights are refined, which keeps clothing weights from bleeding into the body. In a blind artist study it scored around four and a half out of five, against just over three for UniRig. The code is on GitHub and the dataset is on Hugging Face. Export formats aren't stated, so expect some work to get it into FBX or GLB on an Unreal or Unity skeleton. It's research grade, but squarely aimed at secondary-motion rigs.
+
+For A I hair generation, nothing new since Sunday's supplement.
+
+In industry and business, Embark Studios, the team behind ARC Raiders, is providing design and engineering support on Nexon's zombie extraction shooter Nakwon: Last Paradise. A new teaser is out, a fuller trailer is expected at The Game Awards, and it's coming to P C through Steam.
+
+On layoffs, nothing newly confirmed this weekend beyond the PlayerUnknown closure, and the filing doesn't give a headcount.
+
+Announcements and trailers. AdHoc Studio has announced Dispatch Season Two, though it's in early stages and the reveal is just a short teaser. Season One reaches phones on December ninth. Seoul studio Offbeat revealed Doom Breaker, a roguelike action game based on the webtoon, coming to PlayStation Five, Xbox Series, Switch Two and P C. Capcom's Resident Evil Veronica is confirmed for The Game Awards ahead of its twenty twenty-seven launch. And two dates are locked: Kitaria Fables Two arrives April twenty-second next year, and Sanitarium Enhanced lands December fifteenth.
+
+Cancellations and delays: a quiet day, with nothing new since Sunday.
+
+Finally, inside baseball. Jason Schreier at Bloomberg reports that Rockstar employees rejected unionizing because of Grand Theft Auto Six bonuses, tensions with the organizers, and bad timing. And unconfirmed for now: a clip claimed to show Riot's soccer game, codenamed Project F L X, has leaked. Riot hasn't commented.
+
+That's your brief. Links to everything are in your email. Have a good Monday, and enjoy the calm before Game Awards week.
