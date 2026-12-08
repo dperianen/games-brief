@@ -1,0 +1,23 @@
+Good morning Darren, here's your Games Brief for Tuesday, December 8.
+
+Three stories lead today. First, Bonfire Studios, the company Rob Pardo founded after leaving Blizzard, is closing. Its free-to-play battle royale Arkheron goes offline on December 31, only about five weeks after its Early Access launch. That's after six years of development and around eighty million dollars raised. Second, the Steam page for E A and Motive's Marvel's Iron Man again carries a generative A I disclosure. The note was spotted, briefly disappeared, and then came back. Third, Blizzard says there will be no full BlizzCon in 2027. The next one is November eighteenth and nineteenth, 2028, in Anaheim.
+
+On to A I in games. The Iron Man disclosure says only that generative A I "may have been used" for pre-rendered or live-generated content. It's the vaguest wording Steam allows, and it's on a big licensed game that isn't due until 2027. Separately, players found a hidden message in Ubisoft's Rayman Legends Retold. You turn on menu narration and enter a button code, and a voice says games need developers and that A I won't match the love and passion people put into them. It comes days after reports, which Ubisoft denies, that its teams have to justify not using generative A I. Ubisoft may patch the message out.
+
+In three D generative A I and mesh generation, it's a quiet day. There are no new models or tools since Sunday.
+
+There are three items in auto-rigging. OctoRig Studio is a new free, open-source front end that runs the UniRig model locally to predict a skeleton and skin weights. It exports animated G L B or Blender files and builds simple face controls. It needs an Nvidia card with eight gigabytes of video memory, and the repository is very early, so it's for experiments, not production. A new arXiv paper called P I S refines skin weights at test time with no training. It only changes the weights, so it drops into any standard linear blend skinning pipeline, game engines included. On Objaverse assets it cut distortion metrics by twenty to forty percent, and it was also tested as a cleanup pass on RigAnything output. For props, a new paper called Rivet generates articulated objects from a single image, checking part splits and estimating joints. It's research-grade, with no export format or code yet.
+
+AI hair generation is quiet. There's nothing new since Sunday's supplement.
+
+In industry and business, Blizzard is replacing the 2027 BlizzCon with a series of smaller, developer-led showcases. Capcom says Onimusha: Way of the Sword has passed two million copies. And Sony pushed a PlayStation Portal update that adds cloud streaming for child accounts and a redesigned quick menu.
+
+On layoffs, Bonfire's closure reportedly affects about a hundred people. Last week, social casino publisher Playstudios began cutting around twenty-two percent of its global staff, mostly at its Tel Aviv studio. And new data from Amir Satvat counts two hundred and three studio closures from 2022 to 2026, and nearly fifteen thousand games jobs lost in 2026 alone.
+
+In announcements and trailers, NetEase released a game overview trailer for ANANTA and opened PlayStation 5 pre-orders. It's out January fifteenth. Sega's Ryu Ga Gotoku Studio released a story trailer for Stranger Than Heaven covering acts four and five, set in Atami and Shinjuku.
+
+For cancellations and delays, Arkheron's shutdown is the big one. Starfinder: Afterlight, the Paizo-licensed role-playing game previously slated for 2026, now enters Steam Early Access on January twenty-first, 2027, with a first act of ten to fifteen hours.
+
+Finally, inside baseball. A closed beta test for Back 4 Blood 2 has shown up on SteamDB with no developer or publisher listed. That points to a reveal at The Game Awards on Thursday, but nothing is confirmed.
+
+That's your brief. Links to everything are in your email. Have a good Tuesday.
