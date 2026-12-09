@@ -1,0 +1,31 @@
+Good morning Darren, here's your Games Brief for Wednesday, December 9.
+
+It's the eve of The Game Awards and a fairly light news day, so let's keep it tight. Here are the top three.
+
+First, BAFTA has published the longlist for its 2027 Games Awards, and Grand Theft Auto Six dominates it, showing up in at least nine categories, including Best Game. Second, Camouflaj, the V R studio Meta nearly shut down, is back as an independent company with more than thirty staff, and its first new release, Lumines Arise on Quest 3, lands on December fourteenth. Third, Valve has quietly switched off co-op matchmaking in Portal 2. It hasn't given a reason, but players point to a suspected remote code execution exploit in the Source engine.
+
+On A I in games, it's a quiet day. Nothing new has landed since yesterday's Iron Man disclosure story and the hidden anti A I message in Rayman Legends Retold.
+
+3D generative A I and mesh generation is quiet too. There were no new verified model, tool or paper releases in the last day.
+
+On auto-rigging, there's one watch item. A new arXiv paper called R f M, short for Zero-Shot Rigging from Video Diffusion Models, has just been posted. Going by the title, the idea is to pull rigging information out of video generation models without rig-specific training. I couldn't read the abstract today, so treat it as one to check rather than a confirmed result. The other rigging items from earlier this week, OctoRig Studio, the P I S skin-weight refiner and Rivet, were all in yesterday's brief.
+
+On A I hair generation, also quiet. There's nothing new beyond Sunday's supplement on HairDeck, HairCS and Neuroll.
+
+Now, industry and business. The BAFTA longlist covers games released between mid November 2025 and mid November 2026. Beyond G T A Six, Star Wars Galactic Racer picks up around ten mentions. They sit alongside 007 First Light, Control Resonant, Call of Duty Modern Warfare 4, Resident Evil Requiem, Forza Horizon 6 and Pragmata. Smaller titles like Cairn, Mixtape and Dressmaker are in the mix too.
+
+Riot has put two League of Legends universe games on Roblox, both built with the studio Twin Atlas. Wreck the Nexus is a fast, A R A M style mode with twelve champions. Spatula Smackdown is a simplified Teamfight Tactics. Riot says it hasn't decided their long-term future, but it's another big I P holder using Roblox to reach a younger audience.
+
+On Camouflaj, founder Ryan Payton negotiated with Meta to take back the company and its key technology after most of the staff were laid off. The transfer actually closed in April, and the studio is only now going public with it.
+
+And Raw Fury has signed Llamalandia for PlayStation 5, Xbox Series, Switch 2 and PC.
+
+Layoffs: a quiet day. There were no new verified cuts in the last twenty-four hours beyond yesterday's Bonfire and Playstudios news.
+
+Announcements and trailers. Imperium Romanum Two has been announced for PlayStation 5, Xbox Series and PC. Payday Aces High is coming to PlayStation V R 2 in early 2027. Cairn reaches Xbox Series in spring 2027. Xplorite, an action-adventure Metroidvania, has a March eighteenth, 2027 date across all the major platforms. And Nickelodeon Cozy Adventures, a camping sim, was announced for pretty much everything.
+
+Cancellations and delays. Corpse Party Two, Darkness Distortion, slips from 2026 to July twenty-second, 2027, and picks up a digital-only Switch 2 version along the way.
+
+Finally, inside baseball. With the Portal 2 shutdown, community warnings say the suspected exploit could affect other Source games too. So far, though, only Portal 2 has lost matchmaking, and Valve hasn't commented. Separately, more purported screenshots from Aspyr's earlier Knights of the Old Republic remake build have surfaced. That's unconfirmed. And ahead of tomorrow night's show, the rumor list is long. Bloomberg's Jason Schreier has reported a big E A reveal, which many expect to be Star Wars Jedi 3. There's also unverified talk of Persona 6, BioShock remasters and a new FromSoftware game reportedly called Ghostlights. Treat all of it as unconfirmed until it's on stage.
+
+That's your brief. Links to everything are in your email. Enjoy the show tomorrow, and have a good Wednesday.
