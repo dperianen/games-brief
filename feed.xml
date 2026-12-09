@@ -5,12 +5,21 @@
     <link>https://dperianen.github.io/games-brief</link>
     <description>A private daily briefing on AI in games, 3D generative AI, studio news, layoffs, announcements, trailers and cancellations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:18:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:38:33 +0000</lastBuildDate>
     <itunes:author>Darren Perianen</itunes:author>
     <itunes:image href="https://dperianen.github.io/games-brief/cover.png"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Games Brief — Wednesday, December 9, 2026</title>
+      <description>A light pre-Game Awards day: BAFTA's 2027 longlist is led by GTA VI, Camouflaj returns as an independent studio, and Valve disabled Portal 2 co-op matchmaking amid a suspected Source exploit.</description>
+      <guid isPermaLink="false">games-brief-2026-12-09.mp3-2156396</guid>
+      <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://dperianen.github.io/games-brief/episodes/games-brief-2026-12-09.mp3" length="2156396" type="audio/mpeg"/>
+      <itunes:duration>04:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Games Brief — Tuesday, December 8, 2026</title>
       <description>Rob Pardo's Bonfire Studios is closing and shutting down Arkheron five weeks after launch, EA's Iron Man Steam page again carries a generative A I disclosure, and Blizzard is skipping a 2027 BlizzCon until November 2028.</description>
