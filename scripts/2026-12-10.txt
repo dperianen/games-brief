@@ -1,0 +1,25 @@
+Good morning Darren, here's your Games Brief for Thursday, December 10.
+
+It's Game Awards day, so the news cycle is mostly leaks and positioning ahead of tonight's show. There's one big business story, though, and a lively day on A I. Here are the top three.
+
+First, the Financial Times reports that Saudi Arabia's Public Investment Fund wants to merge Electronic Arts with its own Savvy Games Group. E A chief executive Andrew Wilson would reportedly run the combined company. The deal could be announced within weeks, but it isn't final, and none of the companies has commented. Second, the A I argument has reached Paradox. After the Crusader Kings Three director admitted using A I in writing for the Silk and Silver expansion, the Europa Universalis Five director and other Paradox developers are now openly defending their use of Claude. Third, the pre-show leaks keep coming. The Witcher Four briefly appeared on the Xbox store before Microsoft pulled it, and purported Injustice Three screenshots are circulating.
+
+On A I in games, it was a busy day for studio statements. Over the weekend, Crusader Kings Three director Alexander Oltner said on Paradox's forums that some events in Silk and Silver were well below the studio's quality bar. He said he wrote the worst lines himself and had used A I for ideation and phrasing. Now the Europa Universalis Five game director says he's trying to save jobs with A I, and several other Paradox developers are pushing back on the "corporate greed" framing. CD Projekt Red has also set out its position. It uses A I for efficiency, but says everything the player sees and experiences in The Witcher Four and Cyberpunk Two is made by people. At Epic, a co-founder dismissed the backlash over A I in Fortnite as silly and insisted not a single asset looks like slop. And a stolen Grand Theft Auto Six animation has turned into a case study in how hard it is now to tell real leaks from generated fakes.
+
+On 3D generative A I and mesh generation, it's a quiet day. I found no new verified model, tool or paper releases.
+
+Auto-rigging is quiet too. The R f M paper on zero-shot rigging from video diffusion models is still on the watch list. I couldn't get to the full text again today, so I'll report properly once I've read it.
+
+A I hair generation is also quiet, with nothing new since the HairDeck, HairCS and Neuroll items earlier in the week.
+
+Now, industry and business. More on the E A story first. E A's leveraged buyout closed in August and left the company with roughly twenty billion dollars of debt. Savvy already owns Scopely, Niantic and Moonton. Silver Lake and Affinity Partners, E A's other backers, reportedly wouldn't be affected. Bloomberg first floated the idea back in September. Elsewhere, a lawsuit against Valve that has run nearly six years, with more than seven hundred documents filed, is finally heading to a jury trial. Nvidia has launched Reflex Two in The Finals, claiming up to seventy-four percent lower latency. Bungie's Marathon picked up about forty-five thousand Steam players overnight after its new player versus environment mode launched. And sad news: Hal Barwood, the LucasArts veteran behind Indiana Jones and the Fate of Atlantis, has died at eighty-six.
+
+On layoffs, it's a quiet day. I found no new verified cuts in the last twenty-four hours.
+
+Announcements and trailers. A Twin Peaks horror game has been revealed. It's set in the nineties, has PlayStation One style graphics inspired by Resident Evil and Dino Crisis, and has the approval of series co-creator Mark Frost. A cat-themed hidden object Fallout spin-off surprise-launched as part of a wider pets celebration. Pearl Abyss has brought DokeV back after five years, and says a proper gameplay reveal is coming for its next open-world game after Crimson Desert. And The Game Awards go live tonight.
+
+On cancellations and delays, a quiet day, with nothing new confirmed.
+
+Finally, inside baseball, and all of this is unconfirmed. The Witcher Four's Xbox store listing went up and came down quickly, which fans read as a sign a new trailer is coming tonight. Screenshots said to be from Injustice Three, showing Batman, Superman and others, have leaked. That's a Warner Brothers Games title, so check internal guidance before you discuss it. A release date for Spyro A Realm Beyond reportedly leaked ahead of its Game Awards slot. And reports say Grand Theft Auto Six Online is at least six months away.
+
+That's your brief. Links to everything are in your email. Enjoy the show tonight, and have a good Thursday.
