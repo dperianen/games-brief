@@ -5,12 +5,21 @@
     <link>https://dperianen.github.io/games-brief</link>
     <description>A private daily briefing on AI in games, 3D generative AI, studio news, layoffs, announcements, trailers and cancellations.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:22:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:18:01 +0000</lastBuildDate>
     <itunes:author>Darren Perianen</itunes:author>
     <itunes:image href="https://dperianen.github.io/games-brief/cover.png"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Games Brief — Friday, December 11, 2026</title>
+      <description>GTA VI sweeps The Game Awards with eight wins including Game of the Year, BioShock returns with a new game and a remake alongside Judas, and Tencent puts €448M into Ubisoft.</description>
+      <guid isPermaLink="false">games-brief-2026-12-11.mp3-2142572</guid>
+      <pubDate>Fri, 11 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://dperianen.github.io/games-brief/episodes/games-brief-2026-12-11.mp3" length="2142572" type="audio/mpeg"/>
+      <itunes:duration>04:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Games Brief — Thursday, December 10, 2026</title>
       <description>The FT reports Saudi Arabia's PIF wants to merge EA with Savvy Games Group, Paradox developers are defending their use of Claude after a Crusader Kings 3 AI-writing admission, and Witcher 4 and Injustice 3 leaks surfaced ahead of tonight's Game Awards.</description>
