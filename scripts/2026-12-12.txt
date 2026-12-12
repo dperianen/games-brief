@@ -1,0 +1,25 @@
+Good morning Darren, here's your Games Brief for Saturday, December twelfth.
+
+It's the quiet morning after The Game Awards, but one release matters a lot for your world: Unreal Engine five point nine has shipped. Let's start there.
+
+First, the top three. Unreal Engine five point nine is out, and it's the most A I heavy engine release Epic has done. It brings in-editor mesh generation, text-to-animation powered by NVIDIA's Kimodo model, and an always-on connection for A I agents. Second, Meshy has released a preview of a model called T3 that generates low-poly meshes with native quad topology. And third, at The Game Awards, Casey Hudson used his presenter slot to mourn BioWare's closure and back the fan campaign to save Mass Effect.
+
+On to A I in games. Epic says five point nine is the first engine release built mainly with agentic workflows. Its Unreal Assistant now works inside the editor alongside coding agents like Claude Code, Codex, Cursor and OpenCode. The Unreal M C P server, which lets agents drive the editor through its Python interfaces, now launches automatically with the editor, and a new toolset lets agents search the Fab marketplace and drop assets into a project. Reaction during the preview was split: some developers said they'd stay on five point eight because of the asset generation, while others welcomed the agent support. Alongside it, MetaHuman five point nine lets an A I agent or a Python script run every stage of MetaHuman Animator, from footage ingest through processing and export. That opens the door to batch facial capture with no one sitting at the interface.
+
+Now three D generative A I and mesh generation. The new Unreal Canvas is an experimental workspace that generates concept art, images, video and three D meshes inside the editor. It works from text prompts, reference images, or your own scene, and you can bring your own A P I keys. Epic hasn't said which mesh models power it, or anything about topology and U Vs, so for now it looks like blockout territory rather than final assets. Separately, Meshy's T3 preview outputs low-poly models with native quads, up to fifteen thousand quads or thirty thousand triangles, exported as F B X. Meshy says it places edge loops at the joints to help deformation after rigging. Coming the same week as Tencent's PolyGen three, it's a sign that retopology is becoming a standard part of generative three D tools, and it's worth a side-by-side deformation test. One more practical change in five point nine: a new option keeps artist-modeled quads intact on skeletal mesh import, so you can edit them in the engine and export them back out to F B X.
+
+Auto-rigging. A new arXiv paper tackles generating articulated objects from a single image, splitting an object into rigid parts and working out the joints between them, which is directly relevant to rigging props automatically. I couldn't read the full paper today because of a fetch limit, so treat it as research stage for now. On the Epic side, MetaHuman's markerless motion capture skeleton moves to a new standard with better-aligned finger joints and cleaner retargeting. And the new Kimodo animation plugin generates motion from a text prompt, a drawn path, or keyed poses. That's motion generation for characters that are already rigged, not rigging itself.
+
+A I hair generation had a quiet week. Neither the Unreal nor the MetaHuman release notes mention groom or hair card changes.
+
+Industry and business. Hollow Knight Silksong jumped back up the Steam charts, passing two hundred and fifty thousand concurrent players on the day its Sea of Sorrow update landed. Keanu Reeves announced a new Cyberpunk anthology for Netflix, and the second season of Secret Level will include Halo. Nintendo is also releasing a limited edition Switch 2 for FromSoftware's The Duskbloods, which arrives in March.
+
+Layoffs. Bonfire Studios, Rob Pardo's team behind the action game Arkheron, closed its doors on Friday, only about two weeks after the game's early access launch. Servers go offline at the end of December. The game is free to play in the meantime, and the remaining staff are making a last attempt to keep it alive.
+
+Announcements. Activision confirmed that Beenox is remaking The Simpsons Hit and Run for PlayStation five, Xbox, Switch 2 and P C, targeting summer twenty twenty-seven. Capcom confirmed a new Phoenix Wright Ace Attorney game led by series creator Shu Takumi, the first all-new entry since twenty seventeen. And Witchfire finally leaves early access in February.
+
+No notable cancellations or delays today.
+
+Finally, inside baseball. The Save Mass Effect campaign reached The Game Awards stage through Casey Hudson, and its petition has now passed three hundred and thirty-nine thousand signatures. The campaign also ran a billboard near the venue promoting the United Videogame Workers union. Several developers made political statements on stage, including calls for a free Palestine, which Game Developer notes breaks with the show's recent years.
+
+That's your brief. Links to everything are in your email. Enjoy your Saturday, Darren.
