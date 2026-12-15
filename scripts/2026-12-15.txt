@@ -1,0 +1,25 @@
+Good morning Darren, here's your Games Brief for Tuesday, December 15.
+
+A fairly quiet Monday in the trade press, but two stories will get talked about in every studio this week, and there's a research paper from Meshy's team that sits right in your lane.
+
+First, the top three. Epic's chief operating officer, Daniel Vogel, posted that none of Grand Theft Auto Six's features are out of reach of A I. He said a game like it could be built with A I tools in months, and that people would mainly be needed to check whether it's actually fun. Tim Sweeney backed him, saying the debate is about when, not whether. Second, Nintendo appears to have new eShop content rules. They ban copycats, heavy asset reuse, mass-produced lookalike games and badly broken ports, starting January sixth. Third, a paper called TaskPart, mostly from Meshy's researchers, breaks generated assets into named, complete parts. It then uses those parts to fix auto-rig weights, find joints on props and build cleaner U V atlases.
+
+On A I in games. Vogel's comments came in replies on X, so they're opinion, not a product announcement. Still, they come from the company behind Unreal, days after Unreal Engine five point nine shipped with in-editor mesh generation and agent support. Expect them to be quoted at you in budget meetings. On the Nintendo story, the rules surfaced in a screenshot from Nintendo's Japanese developer portal, shared by Simon Carless. Game Developer says it verified the page, but Nintendo hasn't commented. The rules don't mention generative A I directly, even though most coverage is framing this as a crackdown on A I slop. Penalties go up to removing a publisher's whole catalogue. On the other side of the debate, Toys for Bob says Spyro: A Realm Beyond was made entirely without A I.
+
+On three D generation, TaskPart is the one to read. A language model plans the parts based on what the asset is for. An image model paints part labels across six views, and those labels are lifted onto the mesh. Then each part's hidden geometry gets filled in, with optional quad remeshing. Each U V chart belongs to one named part, and there's a part I D map, so you can re-texture one part without touching the rest. There's a project page but no code yet. Given who wrote it, this looks like a preview of where Meshy's product is heading. Otherwise, no new model releases since Monday.
+
+Auto-rigging has two items. TaskPart again: it corrects a learned rigger by binding carried items like weapons rigidly to a single bone, and by limiting each vertex's weights to bones in its own part. On twenty-five characters, that cut tearing on rigid props from about six and a half percent to four percent. For props, it predicts joint type, axis and range and writes a U R D F file, finding about twice as many joints as the previous method. Note that's a robotics format, not an F B X skeleton. Second, OctoRig Studio is a free Blender add-on that runs UniRig locally. It outputs G L B or blend files and needs an NVIDIA card with eight gigabytes of memory. It's very early, with two commits and humanoid testing only, but it's an easy way to evaluate UniRig on your own machine.
+
+A I hair was quiet this week. Nothing new and game-ready since PatchLocks, which you had yesterday.
+
+Industry and business. Escape from Tarkov came back online after an outage of about twenty-eight hours. Halo: Campaign Evolved's free Firefight update is out today. Sega is asking fans to vote on ten classic series to feature in twenty twenty-seven. And Sapphire appears to be warning of another A M D graphics card price rise.
+
+Layoffs. nWay, the studio behind the Power Rangers fighting games, shut down abruptly over the weekend. Both Power Rangers games have been delisted, and online play ends this month. The headcount wasn't disclosed.
+
+Announcements. Larian will show ninety minutes of Divinity gameplay at PAX East on April twenty-second, with Swen Vincke saying it makes Baldur's Gate Three look linear. Lords of the Fallen Two already has an expansion planned for twenty twenty-eight. And Geralt returns in The Witcher Four, but not as a playable character.
+
+Cancellations and delays: nothing new today.
+
+Inside baseball. With the Firefight update shipping, Halo: Campaign Evolved's content run is done and the series moves to Activision's Methodical Games. Reports that Halo Studios will close are still unconfirmed. And actor Rahul Kohli says he may stop taking game roles because of harassment from players.
+
+That's your brief. Links to everything are in your email. Have a good Tuesday, Darren.
