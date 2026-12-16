@@ -5,12 +5,21 @@
     <link>https://dperianen.github.io/games-brief</link>
     <description>A private daily briefing on AI in games, 3D generative AI, studio news, layoffs, announcements, trailers and cancellations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:27:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:17:54 +0000</lastBuildDate>
     <itunes:author>Darren Perianen</itunes:author>
     <itunes:image href="https://dperianen.github.io/games-brief/cover.png"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Games Brief — Wednesday, December 16, 2026</title>
+      <description>Roblox's AI game builder reaches US players amid quality concerns, Path of Exile 2 peaks at 958,000 concurrent players across all platforms, and Ubisoft hires Creative Assembly's Roger Collum to run its Prince of Persia and Rayman division.</description>
+      <guid isPermaLink="false">games-brief-2026-12-16.mp3-2770028</guid>
+      <pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://dperianen.github.io/games-brief/episodes/games-brief-2026-12-16.mp3" length="2770028" type="audio/mpeg"/>
+      <itunes:duration>05:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Games Brief — Tuesday, December 15, 2026</title>
       <description>Epic's COO says AI could build a GTA 6-class game in months, Nintendo's leaked eShop rules crack down on copycat and low-effort games from January 6, and Meshy's TaskPart paper uses part decomposition to fix auto-rigs, find prop joints and build cleaner UV atlases.</description>
