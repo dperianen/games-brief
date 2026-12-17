@@ -1,0 +1,23 @@
+Good morning Darren, here's your Games Brief for Thursday, December 17.
+
+Three stories lead today. First, Electronic Arts and Savvy Games Group are officially merging. Saudi Arabia's Public Investment Fund has confirmed that the two will combine into a new company called Savvy Entertainment, with E A's Andrew Wilson as chief executive. It still needs regulatory approval. Second, Variety reports that Halo Studios head Pierre Hintze is leaving, and that Bungie veteran C J Cowan has joined Methodical Games as narrative lead on the next Halo. And third, Squadron 42, Star Citizen's single player campaign, finally has a date: June thirtieth, 2027, on P C.
+
+On to A I in games. Activision has posted a job for an associate director of generative A I engineering in its central technology group. A Bluesky account has tied that role to Beenox's Simpsons Hit and Run remake, which is due next summer. That link is unconfirmed. The listing names neither the game nor the studio, and Activision hasn't commented, so treat it as speculation for now. Beyond that, the conversation is still dominated by Epic's comments about A I and Grand Theft Auto Six, which we covered on Tuesday.
+
+In three D generative A I, the one paper worth your time is called Perceptually Uniform Sliders for Three D Editing. It's a training free method for making A I edits to a three D asset behave like a proper slider. An image guided editor produces the strongest version of the edit, which is lifted back into three D and merged only where the asset actually changes. Each in between step is then generated and anchored to both ends rather than interpolated, so equal slider steps produce equal visible change, and you can stack several instructions. The authors also propose a benchmark for continuous three D editing. There's no code yet, but it's a good pattern for the kind of "a bit more, a bit less" controls artists will expect in A I asset tools. Otherwise it was quiet, with no new commercial model releases.
+
+On auto rigging, it's a quiet day. Looking back across the week, I found nothing beyond the papers we've already covered: P I S, R f M, TaskPart, OctoRig Studio and AffordArt.
+
+A I hair generation is also quiet, with nothing new since mesh to hair on Wednesday and PatchLocks on Monday.
+
+Now industry and business. The Savvy merger turns last week's Financial Times report into fact. The combined company brings E A together with Savvy's portfolio, which includes Scopely, the company behind Monopoly Go and Pokemon Go, and keeps E A as a brand. Former Savvy chief executive Brian Ward isn't part of the new leadership. Nothing has been said yet about structure, headcount or headquarters. Elsewhere, Myst co creator Rand Miller is retiring as chief executive of Cyan on January first. Hannah Gamiel takes over as C E O, and Eric Anderson becomes chief creative officer. Bungie announced a free Starter Edition of Marathon, arriving with the Evolved update in March. New players can explore much of Tau Ceti Four with friends and upgrade to the full forty dollar game whenever they like. Panic has cut the Playdate to one hundred and ninety nine dollars. And Don't Nod's Lost Records, Bloom and Rage, is reportedly being adapted for television.
+
+On layoffs, GameMaker, owned by Opera through YoYo Games, has announced internal layoffs and a restructure, saying it needs to change its business model. It hasn't given a number, but at least five staff have marked themselves as open to work. The cuts follow the earlier release of all its external contractors, and come after this year's switch to a free commercial runtime and a monthly enterprise subscription for console export.
+
+In announcements and trailers, Squadron 42 has a release date trailer out alongside its June thirtieth date, on Steam and Cloud Imperium's own launcher. Pearl Abyss showed new DokeV gameplay, with launch still targeted for 2028. And Saber's Rideshare Stimulator is dated for February ninth.
+
+For delays, World of Warcraft Midnight's second and final major patch moves from late January to mid February. Game director Ion Hazzikostas says Blizzard has been shipping content too often and is reviewing its update cadence.
+
+And for inside baseball, there's more churn around Halo. According to Variety's exclusive, Pierre Hintze is exiting Halo Studios just two weeks after the franchise moved to Activision's Methodical Games, and Methodical has brought in former Bungie writer C J Cowan to lead narrative. Between that and the Savvy deal, ownership and leadership of some of the industry's biggest franchises are still shifting fast as the year closes.
+
+That's your brief. Links to everything are in your email. Have a good Thursday, and talk tomorrow.
