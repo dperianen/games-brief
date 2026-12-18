@@ -1,0 +1,27 @@
+Good morning Darren, here's your Games Brief for Friday, December 18.
+
+Here are today's top three. Paradox has told its staff that using generative A I is mandatory. Unity is letting A I agents work on projects without anyone opening the Editor. And American game spending hit a November record of seven point one four billion dollars.
+
+On to A I in games. Vertical Slice obtained a slide from a Paradox town hall that calls generative A I a company direction, not a personal choice. Staff were told to be ready to show where A I is part of their work, and to explain where it isn't. Employees are worried about promotions and reviews. Paradox told PC Gamer that some of the language was unnecessarily aggressive, but it still wants teams using A I, and says they have flexibility in how. It comes right after the backlash over A I written events in Crusader Kings Three.
+
+Unity's news is called Unity Pipeline. It's a set of tools that let agents and teammates validate assets, fix issues, save versions and trigger builds, all without the Editor. You can also review work in a browser. The closed beta supports GitHub and Unity's own version control, so Perforce isn't on the list. It's free for now. Back in July, Unity was aiming for general availability in November. It now says 2027.
+
+In three D generative A I, Meshy has fixed a practical gap. Its N1 model can now texture the quad meshes that come out of the T3 preview, and keep those quads in O B J and F B X. It can also preserve your existing U Vs when you retexture an F B X. So texturing no longer has to cost you the topology. There are also some dates to check. The Meshy 6 model retires on January twenty eighth. Version one of the A P I, and the local M C P server, both stop working on March fifteenth. If our scripts or benchmarks use any of those, they'll need migrating.
+
+There's also a U V paper called NePO. It pairs a very small learned optimizer with a lightweight solver, to get low distortion, fold free U V maps on dense meshes. It's research stage, and I've only seen a summary, with no benchmark numbers.
+
+On auto-rigging, there's one new paper, on modeling articulated objects with part level control. The catch is that it outputs Gaussian splats, not a skinned mesh with a skeleton. So it isn't a route to Unreal or Unity prop rigs today. I couldn't open the full paper this morning, so that's also based on a summary. Otherwise, nothing new from the commercial rigging platforms.
+
+In A I hair, we have more detail on mesh to hair, the open source project from Wednesday. It separates skin from hair using a bust with the skin masked in green, then handles head hair, mustache, beard, stubble and eyebrows as separate zones. You get grooming brushes and strand physics in the browser. But it still makes strands, not hair cards, so it isn't game ready without a further conversion step.
+
+Now industry and business. That November record was up thirty one percent, driven by Grand Theft Auto Six and the Ocarina of Time remake. Console hardware rose fifty six percent, but mobile fell eighteen percent, and the year so far is still half a percent behind 2025. Valve's Steam Replay shows only ten percent of playtime went to games released this year, down from fourteen percent. In Europe, new state aid rules cover games for the first time from January first, though funding is capped well below film. On the E A and Savvy deal, we now know E A would become a subsidiary of the renamed Savvy Entertainment, in what the Saudi fund calls a proposed reorganisation. And Sony's chief executive says there's no rush to move to a PlayStation 6.
+
+Layoffs were quiet, with no new verified cuts since GameMaker yesterday.
+
+In announcements, Company of Heroes Definitive Edition launches on February eleventh. Falcom revealed Trails beyond the Horizon Two, due in Japan in 2027, plus remakes of two older Trails games. Gungrave Gore Blood Heat arrives on March twenty fifth. And Injustice Three has a teaser pointing to a first broadcast in January. That one's a Warner Brothers Games item, so check internal guidance before you share it.
+
+There's one delay. The English version of Magical Girl Witch Trials slips to early 2027.
+
+Finally, inside baseball. About a hundred and sixty staff at Blackbird Interactive, the Hardspace Shipbreaker studio, have unionized with C W A Canada. Halo Studios will reportedly be co-led by Damon Conn and Angela Hession after Pierre Hintze's exit. Bloomberg reports that The Game Awards asked Saber to pay to keep its leaked Knights of the Old Republic trailer in the show. Saber's chief executive says it hasn't paid anything so far. And Hideo Kojima says his Xbox horror game O D is entering a refining phase.
+
+That's your brief. Links to everything are in your email. Have a great Friday, Darren, and enjoy the weekend.
