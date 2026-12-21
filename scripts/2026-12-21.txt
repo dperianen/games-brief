@@ -1,0 +1,31 @@
+Good morning Darren, here's your Games Brief for Monday, December 21.
+
+It was a quiet weekend ahead of the holidays, but there are three stories worth your time. Roblox is buying a company that makes three D assets with A I. NetEase is shutting down Destiny Rising. And Valve has said no to the demo festivals that were meant to replace February's Steam Next Fest.
+
+Let's start with A I in games. On Friday, Roblox announced two acquisitions. The first is Customuse, an A I platform for creating three D content without complex modeling tools. Its creation and editing workflows will come to Roblox Studio, where coding agents will be able to make and edit game-ready assets directly. The second is Flowstate, whose team will work on evaluating Roblox's three D foundation models. There's no price, and the integration is coming soon rather than live today. Separately, Roblox Studio can now run without its interface in early access, so outside agents can work on a project in the background.
+
+Epic also took some heat this weekend over a clause that bars people from training generative A I on its content. Players called it hypocritical, but Output Lag checked, and the same wording was already in Epic's earlier terms. And Ken Levine told I G N that A I is useful for automated testing and bug reports, but it can't tell you whether a game is fun, because it can't experience one.
+
+On to three D generation, where I have some catch-up items from earlier this month. The one to try is called L C Q Remesh, from Simon Fraser University. It turns a triangle mesh into quads, with closed edge loops around the eyes, mouth and joints. It recovered thirty six percent of the loops an artist would place, against twenty six percent for AutoRemesher, and its meshes deformed more accurately on ten rigged characters. So it still misses most of the loops, but the code is out under a permissive licence, and it's worth benchmarking next to Meshy and Tencent's PolyGen. One of its options can use a Gemini key, so check that before you run anything confidential through it.
+
+A second paper, QuadLoom, takes a different route. An image model sketches the edge flow, then an A I agent builds the quads region by region while a separate critic checks the work. I didn't find any code for that one.
+
+For animation, there's M L Motion Inbetweener, a free add-on for Maya and Blender from a character technical director at Naughty Dog. It fills in the motion between key poses, and it works with most common humanoid rigs. The bundled model is licensed for non-commercial use, though, so don't assume it's cleared for production. And while it isn't A I, Marvelous Designer's latest release adds a control rig for posing imported MetaHumans, which is handy if you're fitting clothing.
+
+In auto-rigging, there was nothing new from the commercial platforms. One open source project is worth a look, although it isn't brand new. AI Auto Rigger is a Blender extension that builds Rigify rigs for two-legged and four-legged characters, including tails. You can have Claude or Codex look at test renders, check the joint placement and suggest weight fixes. It exports F B X set up for Unity, and there's no mention of an Unreal preset. I'd treat it as a reference for how agent-reviewed rigging could work, rather than a production tool.
+
+On hair, there's Humanoit, an open source character editor that runs in the browser and launched last Tuesday. It lets you comb, trim and tint individual locks. To be clear, that's manual grooming, not A I generation. The documentation doesn't mention hair cards or Alembic, and doesn't say whether hair is included in the exports. So as documented, it isn't a route to game-ready hair.
+
+Now industry and business. 007 First Light is getting a sequel. I O Interactive and Amazon M G M confirmed it on Friday, with no date yet. The first game has sold more than five million copies. Skydance is making a Halo film and a Warcraft television series with Xbox. Jonathan Nolan and Lisa Joy are executive producers on Halo, but there's no cast or date for either project. That one touches our own company, so check internal guidance before you share it.
+
+Valve says demo-focused events from third parties would hit the same review backlog that led it to cancel February's Next Fest. For small teams, that's another discovery route gone. And Grand Theft Auto Six streams have been banned on major Chinese platforms since December the twelfth, with no official reason given.
+
+On layoffs, it was quiet, with no new verified cuts since GameMaker last week.
+
+In announcements, the Vampire Survivors studio surprise-launched a four-player party game called Vampire Party. Raft is getting its first expansion, The Deep, in early 2027. Toxic Crusaders is finally dated for April the first. And Nintendo's Zelda movie Direct airs tomorrow at nine a.m. Eastern.
+
+Next, cancellations. Destiny Rising, NetEase's mobile shooter made under licence from Bungie, closes on February the twenty first, about eighteen months after launch. New sign-ups and purchases have already stopped. Epic has also cancelled its Fortnite and Palworld crossover, saying it messed something up and couldn't deliver the promised outfit. Buyers are being refunded, but Epic hasn't explained what went wrong.
+
+And finally, inside baseball. CD Projekt Red's directors told Bloomberg that The Witcher Four has a whole team working only on side content, with Red Dead Redemption Two as a major influence on exploration. And Ken Levine says his input on the BioShock remake was a single half-hour call. It's due in 2028, a year after his own game, Judas.
+
+That's your brief. Links to everything are in your email. Have a good Monday, Darren, and I'll talk to you tomorrow.
