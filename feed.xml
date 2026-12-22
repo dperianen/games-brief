@@ -5,12 +5,21 @@
     <link>https://dperianen.github.io/games-brief</link>
     <description>A private daily briefing on AI in games, 3D generative AI, studio news, layoffs, announcements, trailers and cancellations.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:37:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:39:07 +0000</lastBuildDate>
     <itunes:author>Darren Perianen</itunes:author>
     <itunes:image href="https://dperianen.github.io/games-brief/cover.png"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Games Brief — Tuesday, December 22, 2026</title>
+      <description>A judge throws out the PS5 tariff-refund lawsuit against Sony, Cygames rules out AI in its creative work, and an indie developer quits after a 20-minute ChatGPT clone of his racing game.</description>
+      <guid isPermaLink="false">games-brief-2026-12-22.mp3-2357804</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://dperianen.github.io/games-brief/episodes/games-brief-2026-12-22.mp3" length="2357804" type="audio/mpeg"/>
+      <itunes:duration>04:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Games Brief — Monday, December 21, 2026</title>
       <description>Roblox buys AI 3D asset maker Customuse along with Flowstate, NetEase will shut down Destiny: Rising on February 21, and Valve won't accept demo-focused events to replace February's Steam Next Fest.</description>
