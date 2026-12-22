@@ -1,0 +1,35 @@
+Good morning Darren, here's your Games Brief for Tuesday, December 22.
+
+It's a quiet pre-Christmas news day, with no new layoffs or delays that I could verify. Here are the three stories that matter most.
+
+First, Sony has won the PlayStation 5 tariff case. A judge dismissed the lawsuit that wanted refunds for console price rises blamed on United States tariffs, so Sony keeps its expected tariff refund without passing any of it on to buyers.
+
+Second, Cygames says it has absolutely no intention of using A I in its creative work, at least for now. That came at a shareholder meeting of its parent company, CyberAgent.
+
+Third, the solo developer behind the retro racer Super Polygon Grand Prix says he's leaving the industry after someone cloned his game with ChatGPT in about twenty minutes and posted it for free.
+
+On to A I in games. Cygames is threading a needle. It runs its own internal A I studio for efficiency models, but says none of that will touch its creative output. Kotaku compares it to Capcom's line on its R E Engine work. The company also defended adding nearly six hundred staff in the past year.
+
+The cloning story is a stark one. The copy of Super Polygon Grand Prix reportedly cost about eleven dollars to make. The developer says a week of legal issues and abuse replaced development. He'll ship version one point oh in late January, step away in February, and he's calling on indies to push for legal protection.
+
+There's also an art theft allegation. Concept artist Sylvain Sarrailh says an A I company's promotional video, about making games with A I, recreated his decade-old concept art almost shot for shot. The video appears to have been pulled.
+
+And on Steam, the P S one classics Alundra and Team Buddies have shown up under an untraceable studio credit, with rough upscaled sprites and no A I disclosure. Players suspect low-effort A I ports, though that isn't confirmed.
+
+In three D generation, a new paper called B V H Mesh, accepted for I C L R twenty twenty-seven, generates meshes face by face instead of extracting a surface. It works from images or point clouds, and the weights are already public under an M I T license. I couldn't read the full paper this morning, so treat the quality claims as unverified, but it's worth a test against Meshy and Hunyuan for cleaner topology.
+
+On auto-rigging, the one new item is GenRA, from MacPaw. It doesn't build rigs. It animates existing ones. A multimodal language model reads the skeleton and writes keyframes into a U S D file. It works on characters, animals, vehicles and mechanical props, and raters preferred it to an earlier method about three quarters of the time, at roughly a sixth of the cost. But it's U S D only, tied to the OpenAI A P I, and has no Unreal or Unity path, so for now it's a research reference. Otherwise it's quiet from the commercial rigging platforms.
+
+On hair, a paper called StrandLift tackles real-time strand simulation rather than generation. A tiny neural network drives a hundred and twenty thousand strands at about twelve hundred and fifty updates a second on an R T X forty ninety, with a contact pass that stops hair sinking into the head and body. It's genuinely real-time on strands, so it's relevant to Unreal groom pipelines, but it's a single-author project with no engine plug-in yet. Code and weights are public.
+
+In industry and business, the dismissed Sony suit had argued that Sony was double dipping, by raising prices and then collecting tariff refunds estimated at around five hundred million dollars. Portal designer Kim Swift, laid off by Xbox in twenty twenty-four, has founded a new indie studio, Larkspur Interactive. Mortal Shell Two has passed a million copies about four months after launch. Devolver Digital has taken over publishing God Save Birmingham from Kakao Games. And I O Interactive says its double oh seven First Light sequel will tell its own story, separate from Amazon's upcoming Bond films.
+
+Layoffs: quiet. I found no new verified cuts.
+
+Announcements and trailers. God Save Birmingham, a medieval zombie survival sim, has a new trailer ahead of early access in March twenty twenty-seven. Pearl Abyss has dated DokeV for twenty twenty-eight on PlayStation five, Xbox Series and P C. Dune Awakening adds companions early next year. And Saturday A M Battle Manga is coming to PlayStation five in twenty twenty-seven.
+
+Cancellations and delays: quiet, beyond the Destiny Rising and Palworld news you had yesterday.
+
+Finally, inside baseball. Saber's director told Variety that the Knights of the Old Republic remake's script was rewritten from scratch, driven by the newly voiced protagonist and a cinematic dialogue system. And a BioWare senior animator has posted in-development combat clips from the cancelled Mass Effect Universe, including a teleporting stun grenade. It's a rare glimpse of the project that ended when BioWare was wound down in October.
+
+That's your brief. Links to everything are in your email. Have a good Tuesday, and enjoy the run-up to the holidays.
