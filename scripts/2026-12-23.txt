@@ -1,0 +1,29 @@
+Good morning Darren, here's your Games Brief for Wednesday, December twenty-third.
+
+It's another quiet day before Christmas, but three stories stand out. Epic's Tim Sweeney is warning of serious job losses next year at studios that don't adopt A I. Xbox has explained Monday's outage, which locked players out of their accounts. And Saber says the Knights of the Old Republic remake won't be on Game Pass at launch.
+
+Starting with A I in games. Replying to a post on X, Sweeney predicted that job losses across the industry in twenty twenty-seven will be severe. He said they'll fall on the companies and teams that fail to adopt A I, and that teams which use it well will protect jobs and grow. He described Epic's own aim as making more and better content, faster, to bring in more players and more money. Kotaku points out that Epic laid off more than a thousand people in March. Sweeney has said those cuts came from falling revenue, not from A I. Either way, expect this quote to come up in studio A I policy debates and in union conversations in the new year.
+
+There's an update on the A I cloning worry, too. Drunken Goddess Reflux, the game whose developer cancelled its public demo for fear of A I copycats, has now sold more than three million copies in two weeks. Put that next to this week's story about a racing game cloned in twenty minutes, and you can see why more small teams might hold back demos. That's bad news for Steam's demo-driven discovery.
+
+On three D generative A I and mesh generation, it's a quiet day. I found no new models, tools or papers in the last twenty-four hours. Tripo's H three point five and the BvhMesh paper are still the latest notable releases.
+
+Auto-rigging has one small item. Motion Clerk is a browser tool in private beta that auto-rigs humanoid characters supplied as G L B files. It fits a body rig, then a face rig, and the face shapes survive export to G L B. F B X face export hasn't been verified, the Unity and Unreal guides cover body animation only, and there's no support for creatures or props. The write-up is the company's own. It's worth keeping an eye on for facial rigs on generated heads, but it isn't ready for production.
+
+There's nothing new on A I hair this week beyond the StrandLift simulation paper from yesterday's brief.
+
+On to industry and business. The Xbox outage started around eleven in the morning UK time on Monday, and hit sign-in across console, P C and mobile. Xbox's chief technology officer blamed cloud servers falling out of sync, and everything is back now. Coming after a similar apology for a major outage in July, it's an awkward look for a platform that's leaning ever harder on the cloud.
+
+Methodical Games, the new home of Halo, has started hiring for the next game. Most of the roles are leads, including an art director for early visual development and a rendering engineer. Interestingly, the rendering listing doesn't mention Unreal Engine five, though Insider Gaming cautions against reading too much into that.
+
+Sony plans to sell its Sony City building in Tokyo for around two hundred and seventy billion yen. And the Japan chapter of the I G D A is investigating banks and card networks refusing payments to developers, especially those making adult and anime-style games. Its survey is open until the thirty-first.
+
+On layoffs, it's a quiet day. I found no new verified cuts.
+
+On announcements, Nintendo's live-action Legend of Zelda movie got its first full trailer in Tuesday's Direct. It opens on April thirtieth, and Sam Neill and Yvonne Strahovski are in the cast. Hyrule Warriors, Age of Calamity, gets a Definitive Edition on Switch two on February twenty-fifth, and Curse of the Crimson Stag is dated for January eighteenth.
+
+On cancellations, N C soft is shutting down all of Aion's North American servers on January nineteenth, after more than seventeen years. Recent real-money purchases are being refunded.
+
+And for inside baseball, Saber's chief executive, Matt Karch, explained why the Knights of the Old Republic remake left Aspyr. He said the project was too big for Aspyr's internal team and that they were hitting a wall. It's now Saber's most expensive game, and the original PlayStation exclusivity is gone. There's still no release date. Separately, id Software's Marty Stratton confirmed the studio explored a Perfect Dark reboot, but only as far as concept art, with no gameplay work.
+
+That's your brief. Links to everything are in your email. Have a great Wednesday, and enjoy the run-up to Christmas.
