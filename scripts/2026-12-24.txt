@@ -1,0 +1,25 @@
+Good morning Darren, here's your Games Brief for Thursday, December 24.
+
+It's Christmas Eve, so the news is light, but there are three stories worth your time. PlatinumGames has put Project G.G. on hold. The streamer xQc used A I to clone an unreleased indie game live on stream. And Epic says it will ban Fortnite players who use A I agents in live matches.
+
+Let's start with A I in games. Epic's Fortnite Status account set out a new rule. A I agents are fine for playtesting your own unpublished islands, but using a tool like OpenAI's Skydive against real players can get you suspended or banned. It follows a stunt on December twenty-first, when two content creators used Skydive, a voice and text computer-control tool in the ChatGPT desktop app, to win a three-nil Creative match. Kotaku points out the contrast with Epic pushing A I hard in development. Expect other competitive games to adopt the same line: agents for testing, not for play.
+
+Next, the xQc story. While browsing Steam, the streamer pulled up Basement to the Sky, an unreleased physics rocket-building game from a solo developer, asked his chat what would happen if he stole it, and prompted Claude into a semi-playable copy in about twenty minutes. The developer, who has spent over a year on the game and plans to launch in the second quarter of next year, says he's stressed and disappointed, and that game ideas can't be copyrighted, so he has no legal recourse. xQc says he won't release the prototype and was only testing the new model. Coming right after this week's SPGP case, it's another sign of how cheap gameplay cloning has become, and why more indies are thinking twice about public demos.
+
+One more A I item. Brotato's developer, Evil Empire, has paused new Steam Workshop mods after a surge of malicious uploads it says A I made easier to produce. After the holidays, new mods will need developer approval before anyone can download them. If you run U G C or Workshop support, budget for that kind of moderation.
+
+On three D generative A I and mesh generation, it's a quiet day, with no new models or papers in the last twenty-four hours. One non-A I note: Sparseal has made its iPad modelling and texture-painting app, Uniform, completely free with version two, which adds signed distance fields, layered painting, simple animation and an iPhone version.
+
+Auto-rigging is quiet too. Over the past week I found nothing new beyond Motion Clerk and GenRA, which you've already heard about. A I hair generation is also quiet, with nothing new since StrandLift.
+
+Industry and business. GamesIndustry dot biz's Year in Numbers puts 2026 player spending at about two hundred and seventeen billion dollars, up seven point six percent. Mobile took about a hundred and twenty-two billion, and P C and console were neck and neck at about forty-seven billion each. Grand Theft Auto Six was the top-selling P C and console game worldwide. Separately, Sony has emailed every P S 5 player urging them to set up passkeys and watch for phishing, after a run of social-engineering account takeovers.
+
+On layoffs, it's a quiet day, with no new verified cuts.
+
+Announcements. A satirical comedy film called Halo'd, about Bungie making the first Halo, is in the works, starring Severance's Ólafur Darri Ólafsson and written by David Schneider of The Death of Stalin. It's separate from any official Halo adaptation. Capcom has dated Resident Evil Requiem's Echoes of Spencer expansion for March nineteenth, priced at ten dollars. Sonic Racing CrossWorlds gets an Evangelion pack on January thirteenth. And Grand Theft Auto Six's Lucia actor, Manni Perez, appears in Travis Scott's new music video for the game.
+
+Cancellations and delays. PlatinumGames has confirmed Project G.G. is on hold. C E O Atsushi Inaba says it was being built the old way, and that its fragile foundations showed as the scope grew. The studio is prioritising another, unnamed project and rethinking how it makes games overall. It isn't calling the game cancelled. Level-5 has delayed Inazuma Eleven R E to an unannounced date while it reviews the design. Haruka: Beyond the Stars slips from this year to 2027. And S C S Software now targets 2027 for the console versions of Euro Truck Simulator 2 and American Truck Simulator.
+
+Finally, inside baseball. One for the unconfirmed pile: in a casual Discord comment relayed on Reddit, Bloomberg's Jason Schreier joked that Xbox wishes The Elder Scrolls Six could make 2028. Read that as a best case, not a plan. He has previously said the game is more than two years away, and there's no official date.
+
+That's your brief. Links to everything are in your email. Have a lovely Christmas Eve, Darren, and enjoy the break.
