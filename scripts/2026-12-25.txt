@@ -1,0 +1,27 @@
+Good morning Darren, here's your Games Brief for Friday, December twenty-fifth. Merry Christmas. It's a very quiet news day, so this one is short and leans on a couple of research stories from earlier in the week that we hadn't covered yet.
+
+First, the top three. A Northeastern University study finds that Steam players recommend games that disclose generative A I use far less often than games using procedural generation, at sixty-eight percent versus eighty-six percent. Second, Nintendo is moving to take control of PUX, an Osaka software company it calls a key partner for its development infrastructure. And third, World Labs has shown Martel, a research model that turns a single image into a persistent, editable 3D world.
+
+On A I in games, more on that Steam study. Researchers Mahsa Bazzaz and Seth Cooper looked at just over half a million English-language Steam reviews. They compared about six thousand games that disclosed generative A I with about five thousand that used procedural generation. Nearly two thirds of reviews that actually mention generative A I were negative, and when the team read a sample by hand, the words that kept coming up were lazy and soulless. There are real caveats. Steam's disclosures are self-reported, so undisclosed A I use is invisible, and that hand-read sample was weighted toward negative reviews. Still, it's the first large dataset suggesting the disclosure label itself carries a review penalty, which matters for any studio deciding how to word its Steam disclosure.
+
+Also catching up from earlier in the week: OpenAI launched an early-access program called Voyager. Its first model, G P T Ada, is pitched as able to build fully editable 3D worlds. The demos include a small original game built in Unreal Engine, where the model handled asset creation, scaling and physics. Epic's chief operating officer, Daniel Vogel, said game development will never be the same. For now these are vendor claims with no independent testing.
+
+Over to 3D generation. World Labs' Martel generates a persistent world from one image and can output either Gaussian splats with baked lighting, or a triangle mesh with materials you can relight, so you can move the sun or turn on the street lights. You can copy, move and scale objects in real time and regenerate edited parts of the map. It was trained partly on reconstructed game worlds, including Pax Dei. There's no code, weights or access yet, so for now it's one to watch for blockout and previs, not something to use in production.
+
+Meta also released Action Mesh version two. It takes a video and animates a 3D asset to follow the motion, splitting the asset into a fixed identity and a hundred and twenty-eight deformation nodes, so it holds its shape over long clips. If you feed it your own mesh, it keeps your topology, U Vs and textures. The catch for pipelines is that the output is vertex deformation, not a skeleton, so think vertex caches or a retargeting reference rather than a drop-in rig. It's also under a non-commercial research license.
+
+Auto-rigging is quiet this week, with no new A I releases or papers. One non-A I note: Rumba three point oh, the animation package, now has its own rigging framework, with body and face templates, layered skin painting and pose blending. Its beta Unreal live link streams geometry caches rather than skeletons.
+
+A I hair generation is also quiet, with nothing new since StrandLift.
+
+In industry and business, Nintendo will buy out Morpho's stake in PUX, going from about forty-nine percent to seventy percent for two hundred and ten million yen, with the deal closing in April. PUX has image-recognition expertise, and Nintendo describes it as an important technology partner for its software development infrastructure. Separately, the U S Federal Trade Commission sent another forty-eight million dollars or so in Fortnite refunds, bringing the total paid out to around two hundred and thirty-one million. Activision responded to a sales report on Modern Warfare four, saying the game grew year over year for the series, though it gave no numbers. And in Japan, Switch 2 outsold the PS5 family by more than two to one in the week to December twentieth.
+
+No new layoffs to report.
+
+For announcements and trailers, the survival horror game ILL got a short, grim holiday teaser set in a hospital ward and is still due in twenty twenty-seven. MOSS announced a Raiden arcade collection. Retailer listings show two SpongeBob games coming to Switch 2 next spring and summer. And the cozy monster-inn sim Monsterest enters Early Access on February sixteenth.
+
+On delays, the roguelike R P G Serial World slips from this year into twenty twenty-seven while the team finishes polish and balancing.
+
+And inside baseball is quiet over the holiday.
+
+That's your brief. Links to everything are in your email. Enjoy the day, and Merry Christmas.
