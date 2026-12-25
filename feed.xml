@@ -5,12 +5,21 @@
     <link>https://dperianen.github.io/games-brief</link>
     <description>A private daily briefing on AI in games, 3D generative AI, studio news, layoffs, announcements, trailers and cancellations.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:27:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:27:24 +0000</lastBuildDate>
     <itunes:author>Darren Perianen</itunes:author>
     <itunes:image href="https://dperianen.github.io/games-brief/cover.png"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Games Brief — Friday, December 25, 2026</title>
+      <description>A Northeastern study finds Steam players rate generative-AI games lower, Nintendo moves to take control of dev-infrastructure partner PUX, and World Labs' Martel turns a single image into an editable 3D world.</description>
+      <guid isPermaLink="false">games-brief-2026-12-25.mp3-2435948</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://dperianen.github.io/games-brief/episodes/games-brief-2026-12-25.mp3" length="2435948" type="audio/mpeg"/>
+      <itunes:duration>05:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Games Brief — Thursday, December 24, 2026</title>
       <description>PlatinumGames put Project G.G. on hold, xQc's live AI clone of an unreleased indie game sparked backlash, and Epic said it will ban Fortnite players who use AI agents in live matches.</description>
