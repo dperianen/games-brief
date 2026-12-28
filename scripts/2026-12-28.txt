@@ -1,0 +1,25 @@
+Good morning Darren, here's your Games Brief for Monday, December 28.
+
+It was a very quiet Christmas weekend, so today's brief is short. Two of the top stories are from the middle of last week. Earlier briefs missed them, and they're worth catching up on.
+
+Here are the top three. Roblox has agreed a seventy five million dollar settlement with Texas over child safety. Tencent has released Hy World three, which turns an image into an editable three D world. And Atlus's Katsura Hashino says generative A I will change how the studio makes its R P Gs.
+
+Starting with A I in games. Each year Famitsu asks Japanese creators about their plans, and this year it surveyed a hundred and eighty two of them. Hashino, the director behind Persona and Metaphor ReFantazio, said generative A I and A I agents will likely affect how Atlus makes its R P Gs. He didn't say how. He also said he's directing a new R P G aiming for what he calls J R P G three point oh, but the announcement is still some way off. It's a notable thing for a director at one of Sega's most craft-focused studios to say, especially in the week after Tim Sweeney's warning about A I and layoffs.
+
+On to three D generation. Tencent released Hy World three last Tuesday. From text, one or more images, or a panorama, it generates an eight K panorama, fills in the other viewpoints, and builds a three D Gaussian splat scene. It also remembers viewpoints it visited hundreds of frames earlier, which keeps the world consistent. The part that matters for pipelines is the editing step. Coding agents break the scene into objects, swap in textured meshes from Tencent's Hy three D model, and export the result as an editable Blender scene. Tencent says it will release the game development code and the splat scene integration, but it hasn't confirmed weights, a license, or a timeline, and there's no documented route into Unreal or Unity. For now, the object-to-mesh swap is the interesting part for blockout work, while the background stays as splats.
+
+Auto-rigging is quiet. Looking back over the past week, I found nothing new beyond Motion Clerk, GenRA and the PIS skin weight paper, which you've already heard about. A I hair generation is quiet too, with no new card, groom or strand generation work since StrandLift.
+
+In industry and business, here's more on the Roblox deal. The Texas attorney general announced it on the twenty third, and a judge still has to sign it. Every user will have to pass an age check. Adults will only be able to chat with under sixteens who are their Trusted Friends, and under sixteens won't be able to send Robux. Most of the parental controls phase in between April twenty twenty seven and the end of twenty twenty eight. The seventy five million dollars goes to the state in five instalments, and none of it goes to families. Roblox admits no wrongdoing. Expect other states to use this as a template.
+
+Elsewhere, VRChat set a new all-time peak on Steam on Boxing Day, with almost ninety thousand concurrent players, and that's before counting the Quest store. A fan build of Ghost of Yotei running on the Kyty P S five emulator is now described as playable, though still a work in progress, and Sony hasn't commented. And Melty Blood Type Lumina has passed eight hundred thousand units sold worldwide.
+
+There are no new layoffs to report. I found no verified cuts over the holiday weekend.
+
+On announcements, the same Famitsu survey had Kingdom Hearts four co-director Tai Yasue saying twenty twenty seven will be the year they finally finish development. It also hinted at a possible new action game announcement from Hideaki Itsuno. Capcom's Mega Man producer is promising lots of good news for the series' fortieth anniversary next year, on top of Mega Man Dual Override, which is already set for twenty twenty seven. And Bringer, an Unreal Engine five action R P G, opens an Android tech alpha in January. That will be a useful test of how far a console-class Unreal Engine five game can scale down to phones.
+
+For cancellations and shutdowns, P G A Tour twenty K twenty three's online services end on February twenty eighth. Conan Exiles Legacy on P S four stops selling in-game purchases on January twenty sixth.
+
+Inside baseball is quiet. I found no new credible reporting on development troubles or labor news over the break.
+
+That's your brief. Links to everything are in your email. Enjoy the quiet week, and I'll see you tomorrow.
