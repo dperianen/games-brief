@@ -1,0 +1,27 @@
+Good morning Darren, here's your Games Brief for Tuesday, December twenty-ninth.
+
+It's a quiet holiday-week news cycle, but three stories stand out. Sony has quietly updated the PlayStation privacy policy so account data can be used to train A I models. Source code for the original Sonic the Hedgehog games has leaked. And the developer of Tabletop Simulator now admits to using A I-assisted programming, after weeks of denying any A I in its art.
+
+Let's start with A I in games, and that PlayStation story. Sony's revised privacy policy took effect back on September twenty-ninth, but players only started getting the notification emails from December twenty-sixth onwards. It allows Sony to use account data to develop and train artificial intelligence and machine learning models. Sony's own definition of personal data is broad. It includes voice and text chat content, recorded support calls, user-generated content, gameplay recordings and in-game actions, though the policy doesn't say which of those actually feed training. There's no dedicated opt-out. The existing privacy toggles cover things like ads, marketing and voice data for chat transcription, but nothing for A I training. The British version mentions a right to restrict processing, but when Kotaku tried it, the request timed out. Sony hasn't said whether it is already training on player data. Expect European regulators and worker groups to take an interest. For studios, it's one more platform-holder data policy to weigh against your own commitments to players.
+
+Next, Tabletop Simulator. Berserk Games' big two point oh update broke mods and saves, and recent Steam reviews are running about ninety-two percent negative. On December seventeenth the creator said the game contains zero A I assets, but that statement didn't mention code. A follow-up now confirms the team does use A I-assisted programming, while still insisting all the art is made by hand in Blender and Affinity. The takeaway is that players are blaming A I for what look like Q A failures, and studios will increasingly need to separate code from art when they disclose A I use.
+
+On 3D generative A I and mesh generation, it's a quiet day, with no new text-to-3D, retopology, U V or texturing releases. The same goes for auto-rigging and A I hair generation: nothing new turned up in the seven-day lookback beyond what earlier briefs already covered.
+
+In industry and business, there's an unconfirmed report from Automaton, picked up by Game World Observer, that Valve is moving Steam developer identity checks to a third-party service called Sumsub. The checks reportedly take about five minutes rather than weeks, using a document upload and possibly a webcam. It's based on a letter developers shared on social media, and Valve hasn't announced anything. If true, it fits Valve's wider tightening of submissions after the flood of low-effort A I games that led it to cancel February's Next Fest.
+
+Separately, indie developer Matt Hammill says a Steam coming-soon page for his stealth puzzler Gesundheit is unauthorized. It was listed by a former mobile porting partner and uses his name, art, levels and audio without his consent. He says legal costs are limiting what he can do, and Valve hasn't commented. It's a good reminder to keep I P terms airtight in porting deals.
+
+And a modding milestone close to home: the ArcaneMP multiplayer mod for Hogwarts Legacy on P C now supports sessions of up to one thousand and twenty-four players, with spellcasting between players on brooms. Shared campaign progress isn't supported yet, and there's been no reported response from the publisher.
+
+On layoffs, it's a quiet day, with no new verified cuts.
+
+In announcements and trailers, Type-Moon released an arena introduction video for Fate Extra Record. It shows the round playable in the demo plus the D L C costumes, and the game launches January twenty-eighth on P C, PlayStation and Switch platforms. Bushiroad's twentieth-anniversary New Year Presentation is set for January eighth. And S C S Software shared new screenshots of the North Dakota expansion for American Truck Simulator, still without a release date.
+
+Cancellations and delays are quiet today.
+
+Finally, inside baseball. The Sonic leak reportedly surfaced through The Hidden Palace and covers Sonic one and two plus Doctor Robotnik's Mean Bean Machine. It includes lost levels and sprites of the animal rock band Sonic was once meant to have. Original lead programmer Yuji Naka seemed to confirm the files are real, called it so embarrassing, and explained that the band was cut to make room in the cartridge for the famous Sega voice clip. Sega hasn't commented.
+
+Spike Chunsoft is threatening legal action against people uploading leaked footage of Danganronpa two by two, which launches January fourteenth. There's an unconfirmed theory online that a misconfigured Xbox pre-order made the game briefly playable. And old early-development clips of Pokémon Winds and Waves from the twenty twenty-four Teraleak resurfaced over the holidays. They're untextured and almost certainly don't represent the final game.
+
+That's your brief. Links to everything are in your email. Enjoy the rest of the holiday week, and talk tomorrow.
