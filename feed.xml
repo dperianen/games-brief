@@ -5,12 +5,21 @@
     <link>https://dperianen.github.io/games-brief</link>
     <description>A private daily briefing on AI in games, 3D generative AI, studio news, layoffs, announcements, trailers and cancellations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:16:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:23:17 +0000</lastBuildDate>
     <itunes:author>Darren Perianen</itunes:author>
     <itunes:image href="https://dperianen.github.io/games-brief/cover.png"/>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Games Brief — Wednesday, December 30, 2026</title>
+      <description>Amir Satvat's final 2026 tally counts 13,924 game-industry job cuts with 20,000 forecast for 2027, Owlcat delays Warhammer 40,000: Dark Heresy to February 25, and Moteborn's developers threaten legal action over Asmongold's AI-built game Soul.</description>
+      <guid isPermaLink="false">games-brief-2026-12-30.mp3-2615852</guid>
+      <pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://dperianen.github.io/games-brief/episodes/games-brief-2026-12-30.mp3" length="2615852" type="audio/mpeg"/>
+      <itunes:duration>05:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Games Brief — Tuesday, December 29, 2026</title>
       <description>Sony's updated PlayStation privacy policy allows AI training on account data with no dedicated opt-out, Sonic 1 and 2 source code leaks, and Tabletop Simulator's developer admits AI-assisted programming while denying AI art.</description>
