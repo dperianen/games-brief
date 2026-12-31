@@ -1,0 +1,25 @@
+Good morning Darren, here's your Games Brief for Thursday, December the thirty first.
+
+It's New Year's Eve and the news cycle is about as thin as it gets, so today's brief is short. It also picks up a few items from the last week that slipped past earlier editions.
+
+First, the top three. A new estimate from Alinea Analytics puts Grand Theft Auto Six at about sixty five point four million copies and five point seven billion dollars on PlayStation Five and Xbox, six weeks after launch. Christmas week alone added around two and a half million copies. These are third party estimates, not Take-Two numbers. Second, Pocketpair's publishing head John Buckley says Steam shouldn't block fully A I made games, and he expects Valve to add an A I store tag within weeks. Third, Meta's ActionMesh version two can animate an existing mesh to follow a video in about three seconds.
+
+On to A I in games. Buckley, who runs communications and publishing at the Palworld studio, told GamesRadar that Steam's A I disclosure box is easy to lie on. His view is that players and reviews should police A I made games, not Valve. He compared the tag he expects to the existing filter for mature content. Pocketpair says it doesn't use generative A I itself. For context, the Japanese site Game Spark, citing SteamDB, reports that about forty five percent of the roughly thirty six thousand new games released on Steam in twenty twenty six disclosed generative A I use. With numbers like that, "no A I" gets harder to market as a feature, and a tag-based filter could change how players discover games.
+
+Three D generative A I and mesh generation. Meta's ActionMesh version two came out on December the seventeenth and wasn't in earlier briefs. You give it a video and, optionally, your own mesh or Gaussian splat. It splits the asset into a fixed identity plus a hundred and twenty eight deformation nodes, then generates only the motion of those nodes, so it handles long clips. If you supply a mesh, it keeps your topology and textures, and Meta reports about three seconds per object on an H one hundred, down from eighty six. Two caveats. The output is per-vertex deformation, not a skeleton, and it can't add parts mid-clip. The license is also non-commercial research only, so for now it's something to evaluate, not to ship with.
+
+Also new is a paper from Shandong University that takes on the messy geometry TRELLIS two tends to produce. Their method, called Topo F T, uses reinforcement-style post-training to cut non-manifold edges and holes without losing detail. The practical win is decimation. Aggressive simplification now hits its target face count over ninety five percent of the time, up from as low as fifty three percent. That matters if you're generating L O Ds from generated meshes. Code release isn't confirmed.
+
+Auto-rigging. The one new item is Conceptual Smooth Rigging, an open source Blender skill for A I coding agents, posted on GitHub around Christmas. It isn't a model. It's a set of guides and scripts that steer an agent through fixing contact and deformation problems, like hands sliding off a ledge, feet skating, or pinched joints, and it checks the results from two camera angles. It works inside Blender, so you export as you normally would. It's very early. The demo is a single orc parkour shot, the corrections are fitted to that character, and the author lists open defects. It's more interesting as a pattern for agent-driven rig Q A than as a tool.
+
+A I hair generation is quiet. Nothing new and game ready turned up in the past week.
+
+Industry and business. More of Alinea's G T A numbers: Boxing Day was the biggest day of the holiday week at around sixty two million dollars. They also estimate the game averaged about seventeen million daily players over Christmas week, compared with about nine million for Fortnite. Again, these are estimates covering consoles only. Capcom has set Street Fighter's fortieth anniversary celebration to run from New Year's Day through August twenty twenty eight, starting with Tifa joining Street Fighter Six on January the twenty sixth. And PlayStation Plus for January adds Ghost of Yotei Legends, Kena, Party Animals and Tails of Iron two.
+
+No new layoffs to report today.
+
+Announcements and trailers. G S C Game World posted a five minute New Year teaser for the next chapter of Stalker Two, with no name or date yet. StarToU, the idol game formerly called V Project, showed its first gameplay trailer and starts an Android test on January the eleventh. Bandai Namco says the Digimon Story Time Stranger expansion is still on track for twenty twenty seven, and a story trailer is out. And two smaller titles set dates: Wizard Simulator on January the twenty first, and the deckbuilder Operatives on January the twenty ninth.
+
+No new cancellations or delays, and inside baseball is quiet too.
+
+That's your brief. Links to everything are in your email. Have a great New Year's Eve, and I'll see you in twenty twenty seven.
