@@ -1,0 +1,25 @@
+Good morning Darren, here's your Games Brief for Friday, January first. Happy New Year. It's a thin holiday news cycle, so today's brief is short, and several of the sections are quiet.
+
+First, the top three. Epic's Tim Sweeney posted on X that A I became a viable substitute for traditional game development three months ago, and that developers now have "a few months to adapt, not years." Next, there are new numbers on A I games flooding Steam. Kotaku counted 394 new Steam releases over about two and a half days this week, and 269 of them, roughly 68 percent, carried an A I disclosure. And LEMORION says its small-team co-op hit Meccha Chameleon sold just over 22 million copies in 2026. It's bringing the game to more platforms this year, with Penguin Hotel 3 and a new competitive game also in the works.
+
+On to A I in games. Sweeney's posts on December thirtieth go further than his earlier predictions. He said software companies that were slow to adopt A I are now "roadkill," and he expects studios to face the same shift. In a follow-up, he said he doesn't expect low-effort, vibe-coded games to hold players, and that the winners will be studios that use A I to make good games faster. He floated productivity gains of ten times or more, which is a prediction, not a measured result. For context, 80 Level notes that Epic reportedly left Blueprints out of Unreal Engine 6. Epic also says it used A I to port more than twenty thousand Fortnite Battle Royale Blueprints into about three million lines of Verse, though it's still checking performance and memory. Not everyone agrees. Take-Two's Strauss Zelnick has said generative A I has no part in what Rockstar is building, and Larian is avoiding it for concept art.
+
+Here's the Steam breakdown from Kotaku. On December twenty-eighth there were 173 new releases, and 119 had A I labels. On the twenty-ninth there were 148, and 101 had labels. Former Bungie developer Tuncer Deniz, who now runs Shifty Eye Games, said the flood is burying real indie games. He pointed to one developer who uploaded eight near-identical kids' hidden-object games in a single day. Inven Global ran its own sample of the 190 newest Steam games and found that about two thirds disclosed A I. That's well above the 45 percent figure for 2026 as a whole, so the share is still climbing. It's one more reason a proper A I store tag or filter looks likely.
+
+3D generative A I and mesh generation was quiet. I didn't find a new model or paper I could verify in the window.
+
+Auto-rigging was also quiet, with nothing new in the seven-day lookback that hasn't already been covered.
+
+In A I hair, there were no new A I releases. One non-A I tool is worth knowing about. It's called Parting Placer, a Blender add-on from Ebonix. It places scalp partings for braids, cornrows and locs, then bakes them into color, roughness and normal maps. It's texture-based and game-ready, but it doesn't generate cards or strands.
+
+Now industry and business. Meccha Chameleon's figure of 22.09 million copies comes from LEMORION's own post covering its 2026 fiscal year, and the studio says Penguin Hotel 3 will probably arrive next spring. In Japan, Famitsu's 2026 physical sales chart is led by Tomodachi Life: Living the Dream at about 1.7 million copies, ahead of Rhythm Heaven Groove and Pokémon Pokopia. All of the top five are Nintendo titles. And OtherSide Entertainment, the studio founded by Warren Spector, released the full source code for its stealth game Thick as Thieves on GitHub, minus the third-party assets. The studio is down to fewer than ten people and hasn't said anything about its future.
+
+Layoffs were quiet. I didn't find any new cuts announced.
+
+In announcements and trailers, French-Bread and Aniplex released a battle trailer for Satsuki Yumizuka in Melty Blood: Twi-Lumina, along with the game's opening animation. The game launches April twenty-second on PlayStation, Switch, Switch 2, Xbox One and P C.
+
+For cancellations and delays, there are no new delays, but a few shutdowns are coming up. Conan Exiles Legacy on PS4 shuts down on January twenty-sixth. New World: Aeternum goes offline on all platforms from January thirty-first. And PGA Tour 2K23's online services end on March twelfth.
+
+Finally, inside baseball. Footage of Danganronpa 2x2 leaked ahead of its January fourteenth launch. Spike Chunsoft told fans not to share it and warned of legal action in serious or malicious cases. Separately, Taiwan's ratings board has listed Switch 2 versions of Slitterhead, from Silent Hill creator Keiichiro Toyama's studio, and Dead Island 2. Neither port has been announced, so treat both as unconfirmed.
+
+That's your brief. Links to everything are in your email. Have a great New Year's Day, and I'll talk to you next time.
